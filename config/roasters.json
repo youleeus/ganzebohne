@@ -192,5 +192,25 @@
   "currency": "EUR",
   "lat": 41.39,
   "lon": 2.17
+ },
+ {
+  "name": "CrossCoffee",
+  "url": "https://crosscoffee.de",
+  "city": "Bremen",
+  "country": "DE",
+  "currency": "EUR",
+  "platform": "woocommerce",
+  "lat": 53.08,
+  "lon": 8.8
+ },
+ {
+  "name": "Union Rösterei",
+  "url": "https://unionroesterei.de",
+  "city": "Bremen",
+  "country": "DE",
+  "currency": "EUR",
+  "platform": "woocommerce",
+  "lat": 53.08,
+  "lon": 8.8
  }
 ]

@@ -253,8 +253,70 @@ def parse_product(p, roaster):
     }
 
 
+def woo_to_shopify(w):
+    """WooCommerce-Store-API-Produkt in die Form bringen, die parse_product erwartet."""
+    pr = w.get("prices") or {}
+    unit = 10 ** int(pr.get("currency_minor_unit", 2) or 2)
+    rng = pr.get("price_range") or {}
+    lo = float(rng.get("min_amount") or pr.get("price") or 0) / unit
+    hi = float(rng.get("max_amount") or pr.get("price") or 0) / unit
+    weights = []
+    for a in w.get("attributes") or []:
+        for t in a.get("terms") or []:
+            m = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", t.get("name", "").lower())
+            if m:
+                val = float(m.group(1).replace(",", "."))
+                weights.append(int(val * 1000) if m.group(2) == "kg" else int(val))
+    weights = sorted(set(weights))
+    stock = bool(w.get("is_in_stock", True))
+    if weights:
+        variants = [{"title": f"{weights[0]} g", "price": str(lo), "grams": 0, "available": stock}]
+        if len(weights) > 1:
+            variants.append({"title": f"{weights[-1]} g", "price": str(hi), "grams": 0, "available": stock})
+    else:
+        variants = [{"title": "", "price": str(lo), "grams": 0, "available": stock}]
+    slug_ = (w.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1] or str(w.get("id"))
+    return {
+        "title": html.unescape(w.get("name", "")),
+        "handle": slug_,
+        "product_type": " ".join(c.get("name", "") for c in w.get("categories") or []),
+        "tags": [t.get("name", "") for t in w.get("tags") or []],
+        "body_html": (w.get("short_description") or "") + " " + (w.get("description") or ""),
+        "variants": variants,
+        "_url": w.get("permalink"),
+    }
+
+
+def fetch_woo(r):
+    base = r["url"].rstrip("/")
+    beans = []
+    for page in range(1, 6):
+        prods = get_json(f"{base}/wp-json/wc/store/v1/products?per_page=100&page={page}")
+        if not isinstance(prods, list):
+            break
+        for w in prods:
+            p = woo_to_shopify(w)
+            b = parse_product(p, r)
+            if b:
+                b["url"] = p["_url"] or b["url"]
+                beans.append(b)
+            else:
+                g = parse_gear(p, r)
+                if g:
+                    g["url"] = p["_url"] or g["url"]
+                    GEAR_FOUND.append(g)
+        if len(prods) < 100:
+            break
+        time.sleep(1.5)
+    return beans, "ok"
+
+
 def fetch_roaster(r):
     base = r["url"].rstrip("/")
+    if r.get("platform") == "woocommerce":
+        if not allowed(base, "/wp-json/wc/store/v1/products"):
+            return [], "robots.txt verbietet Abruf"
+        return fetch_woo(r)
     if not allowed(base, "/products.json"):
         return [], "robots.txt verbietet Abruf"
     beans = []
