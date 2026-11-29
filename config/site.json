@@ -3,12 +3,12 @@
   "domain": "ganzebohne.de",
   "base_url": "https://ganzebohne.de",
   "tagline": "Der unabhängige Preisvergleich für ganze Bohnen von Spezialitätenröstern",
-  "launch": false,
+  "launch": true,
   "min_entries_per_page": 5,
   "impressum": {
-    "name": "PLATZHALTER_NAME",
-    "address": "PLATZHALTER_STRASSE<br>PLATZHALTER_PLZ_ORT",
-    "email": "PLATZHALTER_EMAIL"
+    "name": "Julius Michailovskij",
+    "address": "Stader Str. 41b<br>28205 Bremen",
+    "email": "kontakt@bremen.city"
   },
   "affiliate": {}
 }
