@@ -557,9 +557,7 @@
     "Uganda"
    ],
    "process": "Natural",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -582,9 +580,7 @@
     "Uganda"
    ],
    "process": "Natural",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -1263,9 +1259,7 @@
     "Costa Rica"
    ],
    "process": "–",
-   "varieties": [
-    "Caturra"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -1697,10 +1691,7 @@
     "Kolumbien"
    ],
    "process": "Washed",
-   "varieties": [
-    "Pink Bourbon",
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -2616,9 +2607,7 @@
     "Kenia"
    ],
    "process": "–",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -2641,9 +2630,7 @@
     "Kenia"
    ],
    "process": "–",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -2666,9 +2653,7 @@
     "Äthiopien"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -3069,9 +3054,7 @@
     "Äthiopien"
    ],
    "process": "–",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -3232,9 +3215,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -3257,9 +3238,7 @@
     "Guatemala"
    ],
    "process": "Washed",
-   "varieties": [
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -3282,9 +3261,7 @@
     "Guatemala"
    ],
    "process": "–",
-   "varieties": [
-    "Typica"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -3639,9 +3616,7 @@
     "Mexiko"
    ],
    "process": "–",
-   "varieties": [
-    "Caturra"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -4500,9 +4475,7 @@
     "China"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Typica"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -4525,9 +4498,7 @@
     "China"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Typica"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -4550,9 +4521,7 @@
     "China"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Typica"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -4575,9 +4544,7 @@
     "China"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Typica"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -5328,9 +5295,7 @@
     "Indien"
    ],
    "process": "–",
-   "varieties": [
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7028,9 +6993,7 @@
     "Brasilien"
    ],
    "process": "Honey",
-   "varieties": [
-    "Geisha"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7339,9 +7302,7 @@
     "Äthiopien"
    ],
    "process": "Natural",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7364,9 +7325,7 @@
     "Äthiopien"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7438,11 +7397,7 @@
     "Peru"
    ],
    "process": "Washed",
-   "varieties": [
-    "Typica",
-    "Caturra",
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7465,9 +7420,7 @@
     "Ruanda"
    ],
    "process": "Natural",
-   "varieties": [
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7490,9 +7443,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7515,9 +7466,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7540,9 +7489,7 @@
     "El Salvador"
    ],
    "process": "Honey",
-   "varieties": [
-    "Pacamara"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7565,10 +7512,7 @@
     "Guatemala"
    ],
    "process": "Washed",
-   "varieties": [
-    "Caturra",
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7591,9 +7535,7 @@
     "Costa Rica"
    ],
    "process": "Washed",
-   "varieties": [
-    "Caturra"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7691,9 +7633,7 @@
     "Ruanda"
    ],
    "process": "Anaerob",
-   "varieties": [
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7765,10 +7705,7 @@
     "Peru"
    ],
    "process": "Honey",
-   "varieties": [
-    "Geisha",
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7791,10 +7728,7 @@
     "Peru"
    ],
    "process": "Honey",
-   "varieties": [
-    "Geisha",
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7818,7 +7752,6 @@
    ],
    "process": "Washed",
    "varieties": [
-    "Typica",
     "Bourbon"
    ],
    "use": [
@@ -7843,9 +7776,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7868,9 +7799,7 @@
     "Kenia"
    ],
    "process": "Natural",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7893,9 +7822,7 @@
     "Kenia"
    ],
    "process": "Natural",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7941,9 +7868,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -7966,9 +7891,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -7991,9 +7914,7 @@
     "Kenia"
    ],
    "process": "Honey",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -8016,9 +7937,7 @@
     "Kenia"
    ],
    "process": "Honey",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -8041,9 +7960,7 @@
     "Äthiopien"
    ],
    "process": "Natural",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -8066,9 +7983,7 @@
     "Äthiopien"
    ],
    "process": "Natural",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -8881,7 +8796,6 @@
    ],
    "process": "Washed",
    "varieties": [
-    "Geisha",
     "Bourbon"
    ],
    "use": [
@@ -9577,9 +9491,7 @@
     "Kolumbien"
    ],
    "process": "Washed",
-   "varieties": [
-    "Wush Wush"
-   ],
+   "varieties": [],
    "use": [
     "Omni"
    ],
@@ -9653,9 +9565,7 @@
     "Kolumbien"
    ],
    "process": "Honey",
-   "varieties": [
-    "Wush Wush"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -9689,32 +9599,6 @@
    "grams": 250,
    "price": 13.9,
    "price_per_kg": 55.6,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "hoppenworth-ploch/cascara",
-   "name": "[CASCARA] Juan Pablo Marcel Mauricio - Kolumbien",
-   "roaster": "Hoppenworth & Ploch",
-   "roaster_slug": "hoppenworth-ploch",
-   "roaster_country": "DE",
-   "url": "https://hoppenworth-ploch.de/products/cascara",
-   "origin": "Kolumbien",
-   "origins": [
-    "Kolumbien"
-   ],
-   "process": "–",
-   "varieties": [
-    "Pink Bourbon",
-    "Bourbon"
-   ],
-   "use": [
-    "Omni"
-   ],
-   "grams": 100,
-   "price": 10.9,
-   "price_per_kg": 109.0,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -9824,9 +9708,7 @@
     "Äthiopien"
    ],
    "process": "Natural",
-   "varieties": [
-    "Heirloom"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -9849,9 +9731,7 @@
     "Kenia"
    ],
    "process": "Washed",
-   "varieties": [
-    "SL28/SL34"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -9898,10 +9778,7 @@
     "Guatemala"
    ],
    "process": "Washed",
-   "varieties": [
-    "Caturra",
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Espresso"
    ],
@@ -9924,10 +9801,7 @@
     "Mexiko"
    ],
    "process": "Washed",
-   "varieties": [
-    "Typica",
-    "Bourbon"
-   ],
+   "varieties": [],
    "use": [
     "Filter"
    ],
@@ -10621,34 +10495,6 @@
    "grams": 200,
    "price": 13.13,
    "price_per_kg": 65.65,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "the-barn/cascara-coffee-cherry",
-   "name": "CASCARA COFFEE CHERRY",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "roaster_country": "DE",
-   "url": "https://thebarn.de/products/cascara-coffee-cherry",
-   "origin": "Blend",
-   "origins": [
-    "Äthiopien",
-    "Panama",
-    "Guatemala",
-    "Malawi"
-   ],
-   "process": "Natural",
-   "varieties": [
-    "Geisha"
-   ],
-   "use": [
-    "Omni"
-   ],
-   "grams": 100,
-   "price": 10.2,
-   "price_per_kg": 102.0,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11522,10 +11368,10 @@
     "Espresso",
     "Filter"
    ],
-   "grams": 1000,
-   "price": 47.68,
-   "price_per_kg": 47.68,
-   "available": true,
+   "grams": 250,
+   "price": 12.32,
+   "price_per_kg": 49.28,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
