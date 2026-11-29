@@ -2,22 +2,22 @@
  {
   "roaster": "19grams",
   "status": "ok",
-  "beans": 322
+  "beans": 257
  },
  {
   "roaster": "The Barn",
   "status": "ok",
-  "beans": 133
+  "beans": 72
  },
  {
   "roaster": "Bonanza Coffee",
   "status": "ok",
-  "beans": 16
+  "beans": 9
  },
  {
   "roaster": "Five Elephant",
   "status": "ok",
-  "beans": 54
+  "beans": 23
  },
  {
   "roaster": "Father Carpenter",
@@ -27,32 +27,32 @@
  {
   "roaster": "Kaffeemacher",
   "status": "ok",
-  "beans": 82
+  "beans": 9
  },
  {
   "roaster": "Cabana Roasters",
   "status": "ok",
-  "beans": 38
+  "beans": 30
  },
  {
   "roaster": "Fjord Coffee",
   "status": "ok",
-  "beans": 23
+  "beans": 17
  },
  {
   "roaster": "Elbgold",
   "status": "ok",
-  "beans": 43
+  "beans": 17
  },
  {
   "roaster": "Man versus Machine",
   "status": "ok",
-  "beans": 15
+  "beans": 3
  },
  {
   "roaster": "Hoppenworth & Ploch",
   "status": "ok",
-  "beans": 12
+  "beans": 5
  },
  {
   "roaster": "Machhörndl",
@@ -67,7 +67,7 @@
  {
   "roaster": "Simon & Bearns",
   "status": "ok",
-  "beans": 17
+  "beans": 14
  },
  {
   "roaster": "Public Coffee Roasters",
@@ -82,27 +82,17 @@
  {
   "roaster": "Coffee Pirates",
   "status": "ok",
-  "beans": 18
+  "beans": 13
  },
  {
   "roaster": "Gota Coffee",
   "status": "ok",
-  "beans": 30
- },
- {
-  "roaster": "La Cabra",
-  "status": "ok",
-  "beans": 24
+  "beans": 21
  },
  {
   "roaster": "April Coffee",
   "status": "Fehler: HTTPError",
   "beans": 0
- },
- {
-  "roaster": "Coffee Collective",
-  "status": "ok",
-  "beans": 45
  },
  {
   "roaster": "Friedhats",
@@ -117,6 +107,6 @@
  {
   "roaster": "Nomad Coffee",
   "status": "ok",
-  "beans": 14
+  "beans": 0
  }
 ]
