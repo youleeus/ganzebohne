@@ -124,8 +124,9 @@ def main():
         render("hub.html", f"/{key}/", kind=key, kind_label=labels[key], pages=pages)
 
     all_sorted = sorted(beans, key=lambda b: b["price_per_kg"])
-    render("list.html", "/bohnen/", kind="alle", kind_label="Alle Bohnen", name="Alle Bohnen",
-           beans=all_sorted, s=summary(all_sorted), filters=True)
+    if all_sorted:
+        render("list.html", "/bohnen/", kind="alle", kind_label="Alle Bohnen", name="Alle Bohnen",
+               beans=all_sorted, s=summary(all_sorted), filters=True)
 
     origin_stats = sorted(
         ({"name": p["name"], "path": p["path"], **p["s"]} for p in hubs["herkunft"]),

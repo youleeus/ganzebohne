@@ -27,11 +27,9 @@ jobs:
           python-version: "3.12"
       - run: pip install jinja2
       - name: Röster-Daten abrufen
-        if: github.event_name != 'push'
         run: python scripts/fetch.py
         continue-on-error: true
       - name: Daten speichern
-        if: github.event_name != 'push'
         run: |
           git config user.name "ganzebohne-bot"
           git config user.email "actions@users.noreply.github.com"
