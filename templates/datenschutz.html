@@ -1,7 +1,8 @@
 {% extends "base.html" %}
-{% block title %}Datenschutz – {{ site.name }}{% endblock %}
+{% block title %}Datenschutz | {{ site.name }}{% endblock %}
 {% block head %}<meta name="robots" content="noindex">{% endblock %}
 {% block content %}
+<section class="page wrap prose">
 <h1>Datenschutzerklärung</h1>
 <h2>Verantwortlicher</h2>
 <p>{{ site.impressum.name }}, {{ site.impressum.address|replace('<br>', ', ')|safe }}, E-Mail: {{ site.impressum.email }}</p>
@@ -13,4 +14,5 @@
 <p>Klicken Sie auf einen Link zu einer Rösterei, verlassen Sie diese Website. Für die Datenverarbeitung dort ist der jeweilige Shop verantwortlich.</p>
 <h2>Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch sowie Beschwerde bei einer Datenschutz-Aufsichtsbehörde.</p>
+</section>
 {% endblock %}

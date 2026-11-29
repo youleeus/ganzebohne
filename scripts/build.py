@@ -8,6 +8,8 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+import geo
+
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 SITE = json.loads((ROOT / "config/site.json").read_text())
@@ -64,6 +66,70 @@ def summary(beans):
     }
 
 
+RARE = {"Geisha", "Sidra", "Laurina", "Eugenioides", "Pink Bourbon", "Wush Wush", "Pacamara"}
+FRUIT_ORIGINS = {"Äthiopien", "Kenia", "Ruanda", "Burundi", "Panama", "Jemen", "Uganda", "Tansania"}
+CHOC_ORIGINS = {"Brasilien", "Guatemala", "Mexiko", "Peru", "Honduras", "Indien", "Indonesien", "Nicaragua", "El Salvador"}
+
+
+def taste(b):
+    """Grobe Geschmacksrichtung aus Herkunft, Aufbereitung, Varietät und Röstung (keine Verkostung)."""
+    s = 0
+    if b["origin"] in FRUIT_ORIGINS:
+        s += 2
+    if b["origin"] in CHOC_ORIGINS:
+        s -= 2
+    s += {"Natural": 2, "Anaerob": 2, "Carbonic Maceration": 2, "Honey": 1}.get(b["process"], 0)
+    if set(b["varieties"]) & (RARE | {"SL28/SL34", "Heirloom"}):
+        s += 1
+    if b["use"] == ["Espresso"]:
+        s -= 1
+    if b["use"] == ["Filter"]:
+        s += 1
+    return "fruchtig" if s >= 2 else ("schokoladig" if s <= -1 else "ausgewogen")
+
+
+def pick_of_week(beans, updated):
+    pool = [b for b in beans if not b["decaf"] and (set(b["varieties"]) & RARE)]
+    if len(pool) < 3:
+        cut = sorted(b["price_per_kg"] for b in beans)[int(len(beans) * 0.8)] if beans else 0
+        pool = [b for b in beans if b["price_per_kg"] >= cut and not b["decaf"]]
+    if not pool:
+        return None
+    pool.sort(key=lambda b: b["id"])
+    week = dt.date.fromisoformat(updated).isocalendar()[1]
+    return pool[week % len(pool)]
+
+
+def strip_chart(beans, origins, width=760):
+    """Punktdiagramm: jeder Kaffee ein Punkt, Strich = Median, je Herkunft eine Zeile."""
+    rows = [(o, sorted(b["price_per_kg"] for b in beans if b["origin"] == o)) for o in origins]
+    rows = [r for r in rows if len(r[1]) >= MIN]
+    if not rows:
+        return ""
+    allp = sorted(p for _, ps in rows for p in ps)
+    xmax = min(allp[int(len(allp) * 0.97)] * 1.1, 400)
+    left, right, rh = 130, 20, 34
+    w = width - left - right
+    h = len(rows) * rh + 34
+    out = [f'<svg class="strip" viewBox="0 0 {width} {h}" role="img" aria-label="Preise pro Kilo nach Herkunft">']
+    step = 25 if xmax <= 150 else 50
+    for t in range(0, int(xmax) + 1, step):
+        x = left + t / xmax * w
+        out.append(f'<line class="grid" x1="{x:.1f}" x2="{x:.1f}" y1="6" y2="{h - 24}"/><text class="tick" x="{x:.1f}" y="{h - 8}">{t} €</text>')
+    for i, (o, ps) in enumerate(rows):
+        y = 20 + i * rh
+        out.append(f'<a href="/herkunft/{slug(o)}/"><text class="lbl" x="{left - 12}" y="{y + 4}">{o}</text></a>')
+        for j, p in enumerate(ps):
+            x = left + min(p, xmax) / xmax * w
+            jy = y + ((j % 3) - 1) * 4
+            out.append(f'<circle cx="{x:.1f}" cy="{jy:.1f}" r="3.2"/>')
+        m = statistics.median(ps)
+        mx = left + min(m, xmax) / xmax * w
+        out.append(f'<line class="med" x1="{mx:.1f}" x2="{mx:.1f}" y1="{y - 11}" y2="{y + 11}"><title>Median {eur0(m)}/kg</title></line>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 def main():
     data = load()
     updated = data["updated"]
@@ -78,6 +144,7 @@ def main():
         b["link"] = aff.replace("{url}", b["url"]) if aff else b["url"]
         b["sponsored"] = bool(aff)
         b["per_cup"] = round(b["price_per_kg"] * GRAMS_PER_CUP / 1000, 2)
+        b["taste"] = taste(b)
 
     groups = {
         "roester": defaultdict(list), "herkunft": defaultdict(list),
@@ -139,12 +206,33 @@ def main():
         key=lambda x: x["median"], reverse=True)
     changes = [b for b in beans if b["change"]]
     render("market.html", "/marktueberblick/", s=summary(beans), origin_stats=origin_stats,
+           strip=strip_chart(beans, [o["name"] for o in origin_stats]),
            ups=sorted([b for b in changes if b["change"] > 0], key=lambda b: -b["change"])[:10],
            downs=sorted([b for b in changes if b["change"] < 0], key=lambda b: b["change"])[:10])
 
+    origin_counts = {k: len(v) for k, v in groups["herkunft"].items()}
+    roasters_cfg = json.loads((ROOT / "config/roasters.json").read_text())
+    rcount = {}
+    for b in beans:
+        rcount[b["roaster"]] = rcount.get(b["roaster"], 0) + 1
+    points = [{"name": r["name"], "city": r["city"], "lat": r["lat"], "lon": r["lon"], "count": rcount[r["name"]]}
+              for r in roasters_cfg if r.get("lat") and rcount.get(r["name"]) and 45.4 <= r["lat"] <= 56.1 and 3 <= r["lon"] <= 19.5]
+    placed = {q["name"] for q in points}
+    elsewhere = [r for r in roasters_cfg if rcount.get(r["name"]) and r["name"] not in placed]
+    pick = pick_of_week(beans, updated)
+    top_origins = [o for o, _ in sorted(origin_counts.items(), key=lambda x: -x[1])][:9]
+    finder = [{"n": b["name"], "r": b["roaster"], "o": b["origin"], "p": b["process"], "u": b["use"],
+               "k": b["price_per_kg"], "c": b["per_cup"], "l": b["link"], "s": b["sponsored"], "t": b["taste"]}
+              for b in beans if not b["decaf"]]
+    (DIST / "static" / "finder.json").write_text(json.dumps(finder, ensure_ascii=False, separators=(",", ":")))
+    world = geo.world_map(origin_counts, pick["origin"] if pick else None)
+    europe = geo.roaster_map(points)
+    strip = strip_chart(beans, top_origins)
     newest = [b for b in beans if b["new"]][:12]
     geisha = sorted(groups["sorte"].get("Geisha", []), key=lambda b: b["price_per_kg"])
-    render("index.html", "/", s=summary(beans), newest=newest, geisha=geisha[:8], hubs=hubs)
+    render("index.html", "/", s=summary(beans), newest=newest, geisha=geisha[:6], hubs=hubs, pick=pick,
+           world=world, europe=europe, strip=strip, elsewhere=elsewhere, rcount=rcount,
+           origin_counts=sorted(origin_counts.items(), key=lambda x: -x[1]))
     for page in ("ueber", "impressum", "datenschutz"):
         render(f"{page}.html", f"/{page}/")
     (DIST / "404.html").write_text(env.get_template("404.html").render(**common, path="/404"))

@@ -4,42 +4,54 @@
   "url": "https://19grams.coffee",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "The Barn",
   "url": "https://thebarn.de",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Bonanza Coffee",
   "url": "https://www.bonanzacoffee.de",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Five Elephant",
   "url": "https://fiveelephant.com",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Father Carpenter",
   "url": "https://fathercarpenter.com",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Kaffeemacher",
   "url": "https://kaffeemacher.de",
   "city": "Schwarzwald / Basel",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 47.56,
+  "lon": 7.59
  },
  {
   "name": "Cabana Roasters",
@@ -53,42 +65,54 @@
   "url": "https://www.fjord-coffee.de",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Elbgold",
   "url": "https://elbgold.com",
   "city": "Hamburg",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 53.55,
+  "lon": 9.99
  },
  {
   "name": "Man versus Machine",
   "url": "https://mvsm.coffee",
   "city": "München",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 48.14,
+  "lon": 11.58
  },
  {
   "name": "Hoppenworth & Ploch",
   "url": "https://hoppenworth-ploch.de",
   "city": "Frankfurt",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 50.11,
+  "lon": 8.68
  },
  {
   "name": "Machhörndl",
   "url": "https://www.machhoerndl-kaffee.de",
   "city": "Nürnberg",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 49.45,
+  "lon": 11.08
  },
  {
   "name": "JB Kaffee",
   "url": "https://jb-kaffee.de",
   "city": "Wiesbaden",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 50.08,
+  "lon": 8.24
  },
  {
   "name": "Simon & Bearns",
@@ -102,55 +126,71 @@
   "url": "https://publiccoffeeroasters.com",
   "city": "Leipzig",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 51.34,
+  "lon": 12.37
  },
  {
   "name": "Röststätte",
   "url": "https://roeststaette.de",
   "city": "Berlin",
   "country": "DE",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.52,
+  "lon": 13.4
  },
  {
   "name": "Coffee Pirates",
   "url": "https://coffeepirates.at",
   "city": "Wien",
   "country": "AT",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 48.21,
+  "lon": 16.37
  },
  {
   "name": "Gota Coffee",
   "url": "https://gota.coffee",
   "city": "Wien",
   "country": "AT",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 48.21,
+  "lon": 16.37
  },
  {
   "name": "April Coffee",
   "url": "https://aprilcoffeeroasters.com",
   "city": "Kopenhagen",
   "country": "DK",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 55.68,
+  "lon": 12.57
  },
  {
   "name": "Friedhats",
   "url": "https://friedhats.com",
   "city": "Amsterdam",
   "country": "NL",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.37,
+  "lon": 4.9
  },
  {
   "name": "DAK Coffee Roasters",
   "url": "https://www.dakcoffeeroasters.com",
   "city": "Amsterdam",
   "country": "NL",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 52.37,
+  "lon": 4.9
  },
  {
   "name": "Nomad Coffee",
   "url": "https://nomadcoffee.es",
   "city": "Barcelona",
   "country": "ES",
-  "currency": "EUR"
+  "currency": "EUR",
+  "lat": 41.39,
+  "lon": 2.17
  }
 ]

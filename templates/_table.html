@@ -1,14 +1,14 @@
 {% macro bean_table(beans, filters=False) %}
 {% if filters %}
 <div class="filters">
-  <input id="q" type="search" placeholder="Suche: Röster, Kaffee, Farm …" aria-label="Suche">
+  <input id="q" type="search" placeholder="Röster, Kaffee oder Farm suchen" aria-label="Suche">
   <select id="f-origin" aria-label="Herkunft"><option value="">Alle Herkünfte</option>
     {% for o in beans|map(attribute='origin')|unique|sort %}<option>{{ o }}</option>{% endfor %}</select>
   <select id="f-use" aria-label="Zubereitung"><option value="">Jede Zubereitung</option>
     <option>Espresso</option><option>Filter</option><option>Omni</option></select>
   <select id="f-process" aria-label="Aufbereitung"><option value="">Jede Aufbereitung</option>
     {% for p in beans|map(attribute='process')|unique|sort %}{% if p != '–' %}<option>{{ p }}</option>{% endif %}{% endfor %}</select>
-  <label><input id="f-max" type="number" min="0" step="5" placeholder="max. €/kg" aria-label="Höchstpreis pro kg"></label>
+  <label><input id="f-max" type="number" min="0" step="5" placeholder="höchstens € pro kg" aria-label="Höchstpreis pro kg"></label>
   <select id="f-sort" aria-label="Sortierung"><option value="ppk">Günstigste zuerst</option><option value="-ppk">Teuerste zuerst</option><option value="name">Röster A–Z</option></select>
   <span id="count" class="muted"></span>
 </div>
@@ -25,9 +25,17 @@
   <td data-l="Zubereitung">{{ b.use|join(', ') }}</td>
   <td data-l="Packung" class="num">{{ b.price|eur }} / {{ b.grams }} g</td>
   <td data-l="€/kg" class="num"><span><strong>{{ b.price_per_kg|eur0 }}</strong><br><span class="muted small">≈ {{ b.per_cup|eur }}/Tasse</span>{% if b.change %}<br><span class="{{ 'up' if b.change > 0 else 'down' }}">{{ ('%+.1f'|format(b.change))|replace('.', ',') }} %</span>{% endif %}</span></td>
-  <td><a class="go" href="{{ b.link }}" target="_blank" rel="{{ 'sponsored ' if b.sponsored else '' }}nofollow noopener">{% if b.sponsored %}<span class="tag ad">Anzeige</span> {% endif %}Zum Röster ↗</a></td>
+  <td><a class="go" href="{{ b.link }}" target="_blank" rel="{{ 'sponsored ' if b.sponsored else '' }}nofollow noopener">{% if b.sponsored %}<span class="tag ad">Anzeige</span> {% endif %}Beim Röster ansehen</a></td>
 </tr>
 {% endfor %}
 </tbody>
 </table>
+{% endmacro %}
+
+{% macro bean_rows(beans) %}
+{% for b in beans %}<li class="bean">
+  <div class="bean-main"><a class="bean-name" href="{{ b.link }}" target="_blank" rel="{{ 'sponsored ' if b.sponsored else '' }}nofollow noopener">{{ b.name }}</a>
+  <span class="bean-meta">{{ b.roaster }}{% if b.origin not in ('Blend', 'Unbekannt') %}, {{ b.origin }}{% endif %}{% if b.process != '–' %}, {{ b.process }}{% endif %}</span>{% if b.sponsored %} <span class="tag ad">Anzeige</span>{% endif %}</div>
+  <div class="bean-price"><span class="kg">{{ b.price_per_kg|eur0 }}/kg</span><span class="cupp">{{ b.per_cup|eur }} pro Tasse</span></div>
+</li>{% endfor %}
 {% endmacro %}

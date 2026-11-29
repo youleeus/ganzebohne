@@ -7,31 +7,39 @@
 <meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
 {% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <link rel="canonical" href="{{ site.base_url }}{{ path }}">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="/static/fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/karla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/style.css">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 {% block head %}{% endblock %}
 </head>
 <body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="/">Ganze<span>Bohne</span></a>
-    <nav>
-      <a href="/bohnen/">Alle Bohnen</a>
-      <a href="/herkunft/">Herkunft</a>
-      <a href="/sorte/">Varietät</a>
-      <a href="/roester/">Röster</a>
-      <a href="/marktueberblick/">Marktüberblick</a>
+  <div class="wrap top-in">
+    <a class="brand" href="/">GanzeBohne</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="/bohnen/"{% if path == '/bohnen/' %} aria-current="page"{% endif %}>Alle Bohnen</a>
+      <a href="/herkunft/"{% if path.startswith('/herkunft/') %} aria-current="page"{% endif %}>Herkunft</a>
+      <a href="/sorte/"{% if path.startswith('/sorte/') %} aria-current="page"{% endif %}>Varietät</a>
+      <a href="/roester/"{% if path.startswith('/roester/') %} aria-current="page"{% endif %}>Röster</a>
+      <a href="/marktueberblick/"{% if path == '/marktueberblick/' %} aria-current="page"{% endif %}>Preise</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main id="inhalt">
 {% block content %}{% endblock %}
 </main>
-<footer>
-  <div class="wrap">
-    <p>Stand der Daten: {{ updated|de_date }}. Preise und Verfügbarkeit ändern sich laufend; maßgeblich ist der Shop des Rösters.</p>
-    <p>GanzeBohne verkauft keinen Kaffee und wird von keinem Röster für Bewertungen bezahlt. {% if site.affiliate %}Mit „Anzeige“ markierte Links sind Partnerlinks: Kaufst du darüber, erhalten wir eine Provision, der Preis für dich bleibt gleich.{% endif %}</p>
-    <p><a href="/ueber/">Über &amp; Methodik</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="brand small">GanzeBohne</p>
+    <p>Wir verkaufen keinen Kaffee und nehmen kein Geld für Platzierungen. Die Daten stammen aus den Shops der Röstereien und werden jeden Montag neu abgerufen, zuletzt am {{ updated|de_date }}. Maßgeblich sind immer Preis und Angaben im Shop.{% if site.affiliate %} Links mit dem Hinweis „Anzeige“ sind Partnerlinks: Kaufst du darüber, bekommen wir eine Provision, dein Preis bleibt gleich.{% endif %}</p>
+    <ul class="foot-links">
+      <li><a href="/ueber/">So entstehen die Daten</a></li>
+      <li><a href="/impressum/">Impressum</a></li>
+      <li><a href="/datenschutz/">Datenschutz</a></li>
+    </ul>
   </div>
 </footer>
 {% block scripts %}{% endblock %}

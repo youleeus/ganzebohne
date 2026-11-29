@@ -1,10 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Impressum – {{ site.name }}{% endblock %}
+{% block title %}Impressum | {{ site.name }}{% endblock %}
 {% block head %}<meta name="robots" content="noindex">{% endblock %}
 {% block content %}
+<section class="page wrap prose">
 <h1>Impressum</h1>
 <p>Angaben gemäß § 5 DDG und § 18 MStV</p>
 <p>{{ site.impressum.name }}<br>{{ site.impressum.address|safe }}</p>
 <p>E-Mail: {{ site.impressum.email }}</p>
 <p>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: {{ site.impressum.name }}, Anschrift wie oben.</p>
+</section>
 {% endblock %}

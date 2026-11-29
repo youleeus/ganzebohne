@@ -1,44 +1,103 @@
 {% extends "base.html" %}
-{% from "_table.html" import bean_table %}
-{% block title %}Ganze Bohnen von Spezialitätenröstern im Preisvergleich – {{ site.name }}{% endblock %}
-{% block description %}{% if s %}{{ s.count }} Spezialitätenkaffees als ganze Bohne von {{ s.roasters }} Röstern im Vergleich: Preis pro Kilo, Herkunft, Aufbereitung. Wöchentlich aktualisiert.{% else %}{{ site.tagline }}{% endif %}{% endblock %}
+{% from "_table.html" import bean_rows %}
+{% block title %}Ganze Bohnen von Spezialitätenröstern im Preisvergleich | {{ site.name }}{% endblock %}
+{% block description %}{% if s %}{{ s.count }} Spezialitätenkaffees von {{ s.roasters }} Röstereien im Vergleich: Preis pro Kilo und pro Tasse, Herkunft, Aufbereitung. Jede Woche aktualisiert.{% else %}{{ site.tagline }}{% endif %}{% endblock %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":site.name,"url":site.base_url ~ "/","inLanguage":"de"}|tojson }}</script>
 {% endblock %}
 {% block content %}
-<section class="hero">
-  <h1>Ganze Bohnen von Spezialitätenröstern, ehrlich verglichen</h1>
-  <p class="lead">{{ site.tagline }}. Jede Woche automatisch aktualisiert, unabhängig, ohne gekaufte Testsieger.</p>
-  {% if s %}
-  <div class="stats">
-    <div><b>{{ s.count }}</b><span>Kaffees</span></div>
-    <div><b>{{ s.roasters }}</b><span>Röster</span></div>
-    <div><b>{{ s.median|eur0 }}</b><span>Median pro kg</span></div>
+<section class="hero wrap">
+  <h1 class="intro">Ganze Bohnen von {{ s.roasters if s else 'unabhängigen' }} Spezialitätenröstern, nach Preis pro Kilo und pro Tasse verglichen.</h1>
+  {% if pick %}
+  <div class="pick">
+    <p class="pick-kicker">Kaffee der Woche</p>
+    <p class="pick-origin">{{ pick.origin if pick.origin not in ('Blend', 'Unbekannt') else pick.roaster }}</p>
+    <p class="pick-name">{{ pick.name }}</p>
+    <dl class="label">
+      <div><dt>Röster</dt><dd><a href="/roester/{{ pick.roaster|slug }}/">{{ pick.roaster }}</a></dd></div>
+      {% if pick.varieties %}<div><dt>Varietät</dt><dd>{{ pick.varieties|join(', ') }}</dd></div>{% endif %}
+      {% if pick.process != '–' %}<div><dt>Aufbereitung</dt><dd>{{ pick.process }}</dd></div>{% endif %}
+      <div><dt>Packung</dt><dd>{{ pick.price|eur }} für {{ pick.grams }} g</dd></div>
+      <div><dt>Pro Kilo</dt><dd>{{ pick.price_per_kg|eur0 }}</dd></div>
+      <div class="cup"><dt>Pro Tasse</dt><dd>{{ pick.per_cup|eur }}</dd></div>
+    </dl>
+    <p class="pick-cta"><a class="btn" href="{{ pick.link }}" target="_blank" rel="{{ 'sponsored ' if pick.sponsored else '' }}nofollow noopener">Beim Röster ansehen</a></p>
+    <p class="note">Jeden Montag wählt die Seite eine seltene Varietät aus dem aktuellen Angebot. Ausgewählt wird nach Sorte, nicht nach Geld.</p>
   </div>
-  <p><a class="btn" href="/bohnen/">Alle Bohnen vergleichen</a></p>
-  {% else %}
-  <p class="muted">Die ersten Daten werden gerade gesammelt.</p>
   {% endif %}
 </section>
 
-{% if geisha %}
-<section>
-  <h2>Geisha: die Rarität im Preisvergleich</h2>
-  <p>Die günstigsten aktuellen Geisha-Kaffees unserer Röster. <a href="/sorte/geisha/">Alle Geishas ansehen</a></p>
-  {{ bean_table(geisha) }}
+<section class="finder wrap" id="finder" aria-labelledby="finder-h">
+  <h2 id="finder-h">Welche Bohne passt zu dir?</h2>
+  <p class="lede">Drei Fragen, dann zeigen wir passende Kaffees aus dem aktuellen Angebot. Die Geschmacksrichtung schätzen wir aus Herkunft, Aufbereitung und Röstung. Verkostet haben wir die Kaffees nicht.</p>
+  <form class="finder-form" onsubmit="return false">
+    <fieldset>
+      <legend>Wie soll er schmecken?</legend>
+      <label><input type="radio" name="t" value="fruchtig"><span>Fruchtig und hell</span></label>
+      <label><input type="radio" name="t" value="ausgewogen" checked><span>Ausgewogen</span></label>
+      <label><input type="radio" name="t" value="schokoladig"><span>Schokoladig und kräftig</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>Wie bereitest du ihn zu?</legend>
+      <label><input type="radio" name="u" value="Espresso"><span>Espresso oder Vollautomat</span></label>
+      <label><input type="radio" name="u" value="Filter"><span>Handfilter oder Kanne</span></label>
+      <label><input type="radio" name="u" value="" checked><span>Mal so, mal so</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>Wie viel darf das Kilo kosten?</legend>
+      <label><input type="radio" name="k" value="40"><span>Bis 40 €</span></label>
+      <label><input type="radio" name="k" value="70" checked><span>Bis 70 €</span></label>
+      <label><input type="radio" name="k" value="99999"><span>Egal, es soll besonders sein</span></label>
+    </fieldset>
+  </form>
+  <div id="finder-out" class="finder-out" aria-live="polite"><p class="muted">Die Vorschläge laden …</p></div>
+</section>
+
+{% if world %}
+<section class="origins wrap" aria-labelledby="origins-h">
+  <h2 id="origins-h">Woher die Bohnen kommen</h2>
+  <p class="lede">Kaffee wächst im Gürtel zwischen den Wendekreisen. Je heller ein Land, desto mehr Kaffees von dort haben die Röstereien gerade im Angebot.</p>
+  <figure class="mapfig">{{ world|safe }}</figure>
+  <ul class="origin-list">
+    {% for name, n in origin_counts[:12] %}<li><a href="/herkunft/{{ name|slug }}/">{{ name }}</a> <span>{{ n }}</span></li>{% endfor %}
+  </ul>
 </section>
 {% endif %}
+
+{% if strip %}
+<section class="prices wrap" aria-labelledby="prices-h">
+  <h2 id="prices-h">Was ein Kilo kostet</h2>
+  <p class="lede">Jeder Punkt ist ein Kaffee, der Strich zeigt den mittleren Preis. Über alle Röstereien liegt der Median bei {{ s.median|eur0 }} pro Kilo, das sind etwa {{ (s.median * 15 / 1000)|eur }} pro Tasse.</p>
+  <figure class="chart">{{ strip|safe }}</figure>
+  <p><a href="/marktueberblick/">Mehr zu den Preisen</a></p>
+</section>
+{% endif %}
+
+{% if geisha %}
+<section class="wrap" aria-labelledby="geisha-h">
+  <h2 id="geisha-h">Geisha, die teure Diva</h2>
+  <p class="lede">Die Varietät erzielt bei Auktionen in Panama Rekordpreise. Hier die günstigsten Geishas, die es gerade gibt.</p>
+  <ul class="beans">{{ bean_rows(geisha) }}</ul>
+  <p><a href="/sorte/geisha/">Alle Geishas vergleichen</a></p>
+</section>
+{% endif %}
+
+<section class="roasters wrap" aria-labelledby="roasters-h">
+  <h2 id="roasters-h">Die Röstereien</h2>
+  <p class="lede">Wir lesen die Shops von {{ rcount|length }} Röstereien aus, die meisten aus Deutschland und Österreich.</p>
+  <div class="roast-grid">
+    <figure class="mapfig">{{ europe|safe }}</figure>
+    <ul class="roast-list">
+      {% for name, n in rcount|dictsort(by='value', reverse=True) %}<li><a href="/roester/{{ name|slug }}/">{{ name }}</a> <span>{{ n }} Kaffees</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
 
 {% if newest %}
-<section>
-  <h2>Neu in dieser Woche</h2>
-  {{ bean_table(newest) }}
+<section class="wrap" aria-labelledby="new-h">
+  <h2 id="new-h">Neu seit letzter Woche</h2>
+  <ul class="beans">{{ bean_rows(newest) }}</ul>
 </section>
 {% endif %}
-
-<section class="grid">
-  <div><h2>Nach Herkunft</h2><ul class="links">{% for p in hubs.herkunft[:12] %}<li><a href="{{ p.path }}">{{ p.name }}</a> <span class="muted">{{ p.s.count }} Kaffees, ab {{ p.s.low.price_per_kg|eur0 }}/kg</span></li>{% endfor %}</ul></div>
-  <div><h2>Nach Zubereitung</h2><ul class="links">{% for p in hubs.zubereitung %}<li><a href="{{ p.path }}">{{ p.name }}</a> <span class="muted">{{ p.s.count }} Kaffees</span></li>{% endfor %}</ul>
-  <h2>Nach Varietät</h2><ul class="links">{% for p in hubs.sorte[:8] %}<li><a href="{{ p.path }}">{{ p.name }}</a> <span class="muted">{{ p.s.count }} Kaffees</span></li>{% endfor %}</ul></div>
-</section>
 {% endblock %}
+{% block scripts %}<script src="/static/finder.js" defer></script>{% endblock %}

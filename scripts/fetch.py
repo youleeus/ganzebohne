@@ -80,7 +80,7 @@ EXCLUDE = [
     "milch", "milk", "maschine", "machine", "mill", "handmühle", "hario", "fellow", "comandante",
     "timemore", "goat story", "rhino", "acaia", "gutscheinkarte", "poster", "cap", "hoodie", "socken",
     "adventskalender", "rohkaffee", "green coffee", "cold brew", "tonic", "canister", "kanister",
-    "dampflanze", "leveler", "minerals", "geschenk", "techniques", "advent", "cupping", "grips", "decanter", "thermometer", "jug", "kännchen",
+    "dampflanze", "cascara", "leveler", "minerals", "geschenk", "techniques", "advent", "cupping", "grips", "decanter", "thermometer", "jug", "kännchen",
 ]
 EQUIPMENT_TYPES = ["zubehör", "zubehor", "equipment", "accessor", "merch", "brew gear", "gear", "hardware"]
 COFFEE_HINTS = ["kaffee", "coffee", "espresso", "filter", "bohne", "beans", "omni"]
@@ -107,8 +107,11 @@ def varieties_of(head, body):
     found = find(" " + head + " ", VARIETIES)
     if found:
         return found[:3]
-    snippets = " ".join(m.group(0) for m in re.finditer(r"(variet\w*|varietal|sorte)\W{0,5}.{0,60}", body))
-    return find(" " + snippets + " ", VARIETIES)[:3]
+    # Aus dem Beschreibungstext nur eine ausdrückliche Varietäts-Angabe ("Varietät: ...") werten,
+    # und seltene Varietäten nur aus dem Titel, damit Querverweise nicht zu falschen Geishas führen.
+    snippets = " ".join(m.group(1) for m in re.finditer(r"(?:varietät|varietaet|variety|varietal|varietals|sorte)\s*:\s*([^.\n<]{0,60})", body))
+    rare = {"Geisha", "Sidra", "Laurina", "Eugenioides", "Pink Bourbon", "Wush Wush"}
+    return [v for v in find(" " + snippets + " ", VARIETIES) if v not in rare][:3]
 
 
 def get_json(url):
