@@ -1,0 +1,14 @@
+{
+  "name": "GanzeBohne",
+  "domain": "ganzebohne.de",
+  "base_url": "https://ganzebohne.de",
+  "tagline": "Der unabhängige Preisvergleich für ganze Bohnen von Spezialitätenröstern",
+  "launch": false,
+  "min_entries_per_page": 5,
+  "impressum": {
+    "name": "PLATZHALTER_NAME",
+    "address": "PLATZHALTER_STRASSE<br>PLATZHALTER_PLZ_ORT",
+    "email": "PLATZHALTER_EMAIL"
+  },
+  "affiliate": {}
+}

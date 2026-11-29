@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
+{% if not indexable %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ site.base_url }}{{ path }}">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Ganze<span>Bohne</span></a>
+    <nav>
+      <a href="/bohnen/">Alle Bohnen</a>
+      <a href="/herkunft/">Herkunft</a>
+      <a href="/sorte/">Varietät</a>
+      <a href="/roester/">Röster</a>
+      <a href="/marktueberblick/">Marktüberblick</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer>
+  <div class="wrap">
+    <p>Stand der Daten: {{ updated|de_date }}. Preise und Verfügbarkeit ändern sich laufend; maßgeblich ist der Shop des Rösters.</p>
+    <p>GanzeBohne verkauft keinen Kaffee und wird von keinem Röster für Bewertungen bezahlt. {% if site.affiliate %}Mit „Anzeige“ markierte Links sind Partnerlinks: Kaufst du darüber, erhalten wir eine Provision, der Preis für dich bleibt gleich.{% endif %}</p>
+    <p><a href="/ueber/">Über &amp; Methodik</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

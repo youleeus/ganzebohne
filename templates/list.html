@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_table.html" import bean_table %}
+{% set titles = {
+  'herkunft': name ~ ' Kaffee kaufen: ganze Bohnen im Preisvergleich',
+  'roester': name ~ ': alle Kaffees und Preise pro Kilo',
+  'sorte': name ~ ' Kaffee kaufen: Preisvergleich aller Röster',
+  'zubereitung': 'Spezialitätenbohnen für ' ~ name ~ ' im Preisvergleich',
+  'alle': 'Alle ganzen Bohnen im Preisvergleich'} %}
+{% block title %}{{ titles[kind] }} – {{ site.name }}{% endblock %}
+{% block description %}{{ s.count }} Kaffees{% if kind != 'roester' %} von {{ s.roasters }} Röstern{% endif %}, ab {{ s.low.price_per_kg|eur0 }} pro kg, Median {{ s.median|eur0 }}/kg. Stand {{ updated|de_date }}.{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/">Start</a> › {% if kind != 'alle' %}<a href="/{{ kind }}/">{{ kind_label }}</a> › {% endif %}{{ name }}</p>
+<h1>{{ titles[kind] }}</h1>
+<p class="lead">
+  {% if kind == 'roester' %}Aktuell führen wir {{ s.count }} Kaffees von {{ name }}.{% else %}Aktuell führen wir {{ s.count }} Kaffees von {{ s.roasters }} Röstern.{% endif %}
+  Der Median liegt bei {{ s.median|eur0 }} pro Kilo. Am günstigsten ist „{{ s.low.name }}“ von {{ s.low.roaster }} mit {{ s.low.price_per_kg|eur0 }}/kg, am teuersten „{{ s.high.name }}“ von {{ s.high.roaster }} mit {{ s.high.price_per_kg|eur0 }}/kg.
+  Stand: {{ updated|de_date }}.
+</p>
+{{ bean_table(beans, filters=filters) }}
+<p class="muted small">Preis pro Kilo berechnet aus der kleinsten verfügbaren Packung. Versandkosten sind nicht enthalten.</p>
+{% endblock %}
+{% block scripts %}{% if filters %}<script src="/static/filter.js"></script>{% endif %}{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Marktüberblick Spezialitätenkaffee: Preise pro Kilo ({{ updated|de_date }}) – {{ site.name }}{% endblock %}
+{% block description %}Was ganze Bohnen von Spezialitätenröstern aktuell kosten: Median-Preise nach Herkunft und die größten Preisänderungen der Woche.{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/">Start</a> › Marktüberblick</p>
+<h1>Marktüberblick: Was Spezialitätenkaffee gerade kostet</h1>
+{% if s %}
+<p class="lead">Stand {{ updated|de_date }}: {{ s.count }} Kaffees von {{ s.roasters }} Röstern. Der mittlere Preis (Median) liegt bei {{ s.median|eur0 }} pro Kilo, die Spanne reicht von {{ s.low.price_per_kg|eur0 }} bis {{ s.high.price_per_kg|eur0 }}.</p>
+<h2>Preise nach Herkunft</h2>
+<table class="beans hub">
+<thead><tr><th>Herkunft</th><th class="num">Kaffees</th><th class="num">ab €/kg</th><th class="num">Median €/kg</th><th class="num">bis €/kg</th></tr></thead>
+<tbody>{% for o in origin_stats %}<tr><td data-l="Herkunft"><a href="{{ o.path }}">{{ o.name }}</a></td><td data-l="Kaffees" class="num">{{ o.count }}</td><td data-l="ab" class="num">{{ o.low.price_per_kg|eur0 }}</td><td data-l="Median" class="num">{{ o.median|eur0 }}</td><td data-l="bis" class="num">{{ o.high.price_per_kg|eur0 }}</td></tr>{% endfor %}</tbody>
+</table>
+{% if ups or downs %}
+<h2>Größte Preisänderungen seit dem letzten Abruf</h2>
+<ul class="links">
+{% for b in ups %}<li><span class="up">{{ ('%+.1f'|format(b.change))|replace('.', ',') }} %</span> {{ b.name }} – {{ b.roaster }} ({{ b.price_per_kg|eur0 }}/kg)</li>{% endfor %}
+{% for b in downs %}<li><span class="down">{{ ('%+.1f'|format(b.change))|replace('.', ',') }} %</span> {{ b.name }} – {{ b.roaster }} ({{ b.price_per_kg|eur0 }}/kg)</li>{% endfor %}
+</ul>
+{% endif %}
+{% else %}<p>Noch keine Daten.</p>{% endif %}
+{% endblock %}

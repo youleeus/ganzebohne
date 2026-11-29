@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Spezialitätenkaffee nach {{ kind_label }} – {{ site.name }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/">Start</a> › {{ kind_label }}</p>
+<h1>Spezialitätenkaffee nach {{ kind_label }}</h1>
+<p class="lead">Seiten entstehen erst ab {{ site.min_entries_per_page }} aktuellen Kaffees, damit jeder Vergleich aussagekräftig ist.</p>
+<table class="beans hub">
+<thead><tr><th>{{ kind_label }}</th><th class="num">Kaffees</th><th class="num">ab €/kg</th><th class="num">Median €/kg</th></tr></thead>
+<tbody>
+{% for p in pages|sort(attribute='s.count', reverse=True) %}
+<tr><td data-l="{{ kind_label }}"><a href="{{ p.path }}">{{ p.name }}</a></td><td data-l="Kaffees" class="num">{{ p.s.count }}</td><td data-l="ab €/kg" class="num">{{ p.s.low.price_per_kg|eur0 }}</td><td data-l="Median" class="num">{{ p.s.median|eur0 }}</td></tr>
+{% else %}<tr><td colspan="4" class="muted">Noch keine Einträge.</td></tr>{% endfor %}
+</tbody></table>
+{% endblock %}

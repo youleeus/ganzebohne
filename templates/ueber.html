@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Über GanzeBohne und unsere Methodik{% endblock %}
+{% block content %}
+<h1>Über GanzeBohne</h1>
+<p class="lead">GanzeBohne vergleicht ganze Bohnen von Spezialitätenröstern nach überprüfbaren Fakten: Preis pro Kilo, Herkunft, Aufbereitung, Varietät. Wir verkaufen keinen Kaffee und vergeben keine gekauften Testsiege.</p>
+<h2>So entstehen die Daten</h2>
+<ul>
+  <li>Einmal pro Woche ruft ein Programm die öffentlich zugänglichen Produktdaten der Röster-Shops ab und beachtet dabei die robots.txt.</li>
+  <li>Übernommen werden nur Fakten: Name, Preis, Packungsgröße, Herkunft, Aufbereitung, Varietät und der Link zum Produkt. Beschreibungstexte und Fotos der Röster übernehmen wir nicht.</li>
+  <li>Herkunft, Aufbereitung und Varietät werden automatisch aus Produktnamen und Angaben erkannt. Fehler sind möglich; maßgeblich ist immer die Angabe im Shop des Rösters.</li>
+  <li>Der Preis pro Kilo wird aus der kleinsten verfügbaren Packung berechnet, ohne Versandkosten.</li>
+  <li>Vergleichsseiten entstehen erst ab {{ site.min_entries_per_page }} aktuellen Kaffees.</li>
+</ul>
+<h2>Für Röstereien</h2>
+<p>Unser Abrufprogramm meldet sich als <code>GanzeBohneBot</code>. Sie möchten nicht gelistet werden, eine Angabe ist falsch oder Ihre Rösterei fehlt? Eine kurze Mail an {{ site.impressum.email }} genügt; wir korrigieren das mit dem nächsten Lauf.</p>
+{% endblock %}
