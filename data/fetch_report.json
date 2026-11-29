@@ -108,5 +108,15 @@
   "roaster": "Nomad Coffee",
   "status": "ok",
   "beans": 0
+ },
+ {
+  "roaster": "CrossCoffee",
+  "status": "ok",
+  "beans": 14
+ },
+ {
+  "roaster": "Union Rösterei",
+  "status": "ok",
+  "beans": 4
  }
 ]

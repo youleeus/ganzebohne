@@ -7291,6 +7291,332 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "crosscoffee/espresso-blend-2",
+   "name": "BLEND 2 – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/espresso-blend-2/",
+   "origin": "Blend",
+   "origins": [
+    "Brasilien",
+    "Guatemala",
+    "Indonesien",
+    "Indien"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 500,
+   "price": 34.6,
+   "price_per_kg": 69.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/blend-i-espresso-2",
+   "name": "BLEND I – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/blend-i-espresso-2/",
+   "origin": "Blend",
+   "origins": [
+    "Kenia",
+    "Guatemala"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 500,
+   "price": 34.6,
+   "price_per_kg": 69.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/kiganjo-espresso-2",
+   "name": "KIGANJO – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/kiganjo-espresso-2/",
+   "origin": "Kenia",
+   "origins": [
+    "Kenia"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/kiganjo-filterkaffee",
+   "name": "KIGANJO – FILTERKAFFEE",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/kiganjo-filterkaffee/",
+   "origin": "Kenia",
+   "origins": [
+    "Kenia"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/lampocoy-espresso",
+   "name": "LAMPOCOY – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/lampocoy-espresso/",
+   "origin": "Guatemala",
+   "origins": [
+    "Guatemala"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 500,
+   "price": 34.6,
+   "price_per_kg": 69.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/lampocoy-filterkaffee",
+   "name": "LAMPOCOY – FILTERKAFFEE",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/lampocoy-filterkaffee/",
+   "origin": "Guatemala",
+   "origins": [
+    "Guatemala"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/mejorana-espresso",
+   "name": "MEJORANA Espresso",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/mejorana-espresso/",
+   "origin": "Kolumbien",
+   "origins": [
+    "Kolumbien"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/mejorana-filterkaffee",
+   "name": "MEJORANA – FILTERKAFFEE",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/mejorana-filterkaffee/",
+   "origin": "Kolumbien",
+   "origins": [
+    "Kolumbien"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/pongo-espresso",
+   "name": "Pongo – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/pongo-espresso/",
+   "origin": "Indonesien",
+   "origins": [
+    "Indonesien"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 500,
+   "price": 34.6,
+   "price_per_kg": 69.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/pongo-filterkaffee",
+   "name": "Pongo – Filterkaffee",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/pongo-filterkaffee/",
+   "origin": "Indonesien",
+   "origins": [
+    "Indonesien"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 500,
+   "price": 18.4,
+   "price_per_kg": 36.8,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/tunki-espresso-2",
+   "name": "TUNKI – ESPRESSO",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/tunki-espresso-2/",
+   "origin": "Peru",
+   "origins": [
+    "Peru"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 500,
+   "price": 34.6,
+   "price_per_kg": 69.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/tunik-filterkaffee",
+   "name": "TUNKI – FILTERKAFFEE",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/tunik-filterkaffee/",
+   "origin": "Peru",
+   "origins": [
+    "Peru"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/tuca-marco-espresso",
+   "name": "Tuca Marco – Espresso",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/espresso/tuca-marco-espresso/",
+   "origin": "Brasilien",
+   "origins": [
+    "Brasilien"
+   ],
+   "process": "Natural",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "crosscoffee/tuca-marco-filterkaffee",
+   "name": "Tuca Marco – Filterkaffee",
+   "roaster": "CrossCoffee",
+   "roaster_slug": "crosscoffee",
+   "roaster_country": "DE",
+   "url": "https://www.crosscoffee.de/produkte/kaffee/filterkaffee/tuca-marco-filterkaffee/",
+   "origin": "Brasilien",
+   "origins": [
+    "Brasilien"
+   ],
+   "process": "Natural",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 9.8,
+   "price_per_kg": 39.2,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "elbgold/bombe",
    "name": "BOMBE",
    "roaster": "Elbgold",
@@ -11870,6 +12196,104 @@
    "grams": 150,
    "price": 42.0,
    "price_per_kg": 280.0,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "union-roesterei/deichgold",
+   "name": "Deichgold Kaffee Creme",
+   "roaster": "Union Rösterei",
+   "roaster_slug": "union-roesterei",
+   "roaster_country": "DE",
+   "url": "https://unionroesterei.de/product/deichgold/",
+   "origin": "Blend",
+   "origins": [
+    "Kolumbien",
+    "Brasilien",
+    "Indonesien"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Omni"
+   ],
+   "grams": 250,
+   "price": 7.46,
+   "price_per_kg": 29.84,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "union-roesterei/hansebrand",
+   "name": "Hansebrand Espresso",
+   "roaster": "Union Rösterei",
+   "roaster_slug": "union-roesterei",
+   "roaster_country": "DE",
+   "url": "https://unionroesterei.de/product/hansebrand/",
+   "origin": "Blend",
+   "origins": [
+    "Indonesien",
+    "Indien"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 7.46,
+   "price_per_kg": 29.84,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "union-roesterei/kuestenkind",
+   "name": "Küstenkind Filterkaffee",
+   "roaster": "Union Rösterei",
+   "roaster_slug": "union-roesterei",
+   "roaster_country": "DE",
+   "url": "https://unionroesterei.de/product/kuestenkind/",
+   "origin": "Blend",
+   "origins": [
+    "Kolumbien",
+    "Brasilien"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 7.46,
+   "price_per_kg": 29.84,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "union-roesterei/nordlicht",
+   "name": "Nordlicht Espresso",
+   "roaster": "Union Rösterei",
+   "roaster_slug": "union-roesterei",
+   "roaster_country": "DE",
+   "url": "https://unionroesterei.de/product/nordlicht/",
+   "origin": "Blend",
+   "origins": [
+    "Brasilien",
+    "Honduras",
+    "Indien"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 7.46,
+   "price_per_kg": 29.84,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
