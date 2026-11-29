@@ -87,15 +87,20 @@ COFFEE_HINTS = ["kaffee", "coffee", "espresso", "filter", "bohne", "beans", "omn
 
 
 GEAR = {
-    "Mühlen": ["mühle", "grinder", "comandante", "timemore", "1zpresso", "kinu", "fellow ode", "eureka", "niche zero", "baratza", "mahlkönig", "df64", "lagom"],
-    "Siebträger": ["siebträger", "espressomaschine", "espresso machine", "lelit", "rancilio", "profitec", "la marzocco", "ascaso", "rocket espresso", "bezzera", "decent", "flair", "la pavoni", "ecm "],
-    "Handfilter": ["dripper", "v60", "kalita", "chemex", "aeropress", "orea", "origami", "clever", "handfilter", "pour over", "french press", "moka", "bialetti", "hario switch"],
-    "Waagen": ["waage", "scale", "acaia", "brewista"],
-    "Wasserkocher": ["wasserkocher", "kettle", "stagg"],
+    "Waagen": ["waage", "scale", "balanza"],
+    "Wasserkocher": ["wasserkocher", "kettle", "hervidor", "stagg"],
+    "Siebträger": ["siebträger", "espressomaschine", "espresso machine", "lelit", "rancilio", "profitec", "la marzocco",
+                   "ascaso", "rocket espresso", "bezzera", "flair", "la pavoni", "sage bambino", "sage barista", "sage oracle", "sage dual"],
+    "Handfilter": ["dripper", "v60", "kalita", "chemex", "aeropress", "orea", "origami", "clever", "handfilter",
+                   "french press", "moka", "bialetti", "hario switch"],
+    "Mühlen": ["mühle", "grinder", "molinillo", "comandante", "1zpresso", "kinu", "fellow ode", "eureka", "niche zero",
+               "baratza", "mahlkönig", "df64", "lagom"],
 }
-GEAR_EXCLUDE = ["filterpapier", "filter paper", "papers", "papierfilter", "ersatzteil", "spare", "dichtung", "gasket",
-                "reiniger", "cleaner", "bürste", "brush", "gutschein", "kurs", "workshop", "shirt", "tasse", "cup ",
-                "deckel", "lid", "duschsieb", "shower", "o-ring", "abo", "geschenk", "bundle", "set "]
+GEAR_EXCLUDE = ["filterpapier", "filter paper", "papers", "paper", "papier", "ersatzteil", "spare", "dichtung", "gasket",
+                "reiniger", "cleaner", "bürste", "brush", "gutschein", "kurs", "workshop", "shirt", "tasse", "becher",
+                "deckel", "lid", "duschsieb", "shower", "o-ring", "abo", "geschenk", "bundle", "set ", "server", "decanter",
+                "tray", "holder", "organizer", "book", "buch", "filtros", "reusable filter", "filter full", "filters",
+                "kaffee ", "coffee beans", "washed", "natural", "blend", "röstung", "carafe", "karaffe", "ersatz"]
 
 
 def parse_gear(p, roaster):
@@ -108,8 +113,6 @@ def parse_gear(p, roaster):
     if any(x in t for x in GEAR_EXCLUDE):
         return None
     cat = next((c for c, keys in GEAR.items() if any(k in t for k in keys)), None)
-    if not cat:
-        cat = next((c for c, keys in GEAR.items() if any(k in head for k in keys)), None)
     if not cat:
         return None
     prices = []
@@ -124,7 +127,7 @@ def parse_gear(p, roaster):
     if not prices:
         return None
     price = min(prices)
-    floor = {"Mühlen": 40, "Siebträger": 150, "Handfilter": 10, "Waagen": 20, "Wasserkocher": 25}[cat]
+    floor = {"Mühlen": 40, "Siebträger": 150, "Handfilter": 15, "Waagen": 20, "Wasserkocher": 25}[cat]
     if price < floor:
         return None
     return {
