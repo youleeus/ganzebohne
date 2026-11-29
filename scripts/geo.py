@@ -98,7 +98,8 @@ def path(rings, proj, min_step=0.8):
     return "".join(d)
 
 
-def world_map(counts, highlight=None):
+def world_map(counts, highlight=None, links=None):
+    links = links or {}
     """Kaffeegürtel-Karte: Herkunftsländer nach Anzahl aktueller Kaffees eingefärbt."""
     proj = Projection(-120, 160, -38, 38, 1000)
     mx = max(counts.values()) if counts else 1
@@ -112,7 +113,10 @@ def world_map(counts, highlight=None):
             name, n = by_iso[c["id"]]
             level = 1 + min(3, int(3 * n / mx))
             cls = f"o o{level}" + (" hl" if name == highlight else "")
-            shapes.append(f'<path class="{cls}" d="{d}"><title>{name}: {n} Kaffees</title></path>')
+            el = f'<path class="{cls}" d="{d}"><title>{name}: {n} Kaffees</title></path>'
+            if name in links:
+                el = f'<a href="{links[name]}" aria-label="{name}: {n} Kaffees">{el}</a>'
+            shapes.append(el)
         else:
             shapes.append(f'<path class="land" d="{d}"/>')
     y0 = proj(0, 23.44)[1]
@@ -143,7 +147,9 @@ def roaster_map(points):
         r = 4 + min(10, math.sqrt(n) * 1.3)
         names = ", ".join(f'{p["name"]} ({p["count"]})' for p in ps)
         label = ps[0]["city"]
-        dots.append(f'<g class="city"><circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}"><title>{names}</title></circle>'
-                    f'<text x="{x + r + 4:.1f}" y="{y + 4:.1f}">{label}</text></g>')
+        href = ps[0].get("href") if len(ps) == 1 else None
+        open_a, close_a = (f'<a href="{href}">', '</a>') if href else ("", "")
+        dots.append(f'{open_a}<g class="city"><circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}"><title>{names}</title></circle>'
+                    f'<text x="{x + r + 4:.1f}" y="{y + 4:.1f}">{label}</text></g>{close_a}')
     return (f'<svg class="map europe" viewBox="0 0 {proj.w:.0f} {proj.h:.0f}" role="img" '
             f'aria-label="Karte der Röstereien in Mitteleuropa">{"".join(shapes)}{"".join(dots)}</svg>')

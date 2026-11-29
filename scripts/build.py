@@ -311,7 +311,7 @@ def main():
     rcount = {}
     for b in beans:
         rcount[b["roaster"]] = rcount.get(b["roaster"], 0) + 1
-    points = [{"name": r["name"], "city": r["city"], "lat": r["lat"], "lon": r["lon"], "count": rcount[r["name"]]}
+    points = [{"name": r["name"], "city": r["city"], "lat": r["lat"], "lon": r["lon"], "count": rcount[r["name"]], "href": f"/roester/{slug(r['name'])}/" if rcount[r["name"]] >= MIN else None}
               for r in roasters_cfg if r.get("lat") and rcount.get(r["name"]) and 45.4 <= r["lat"] <= 56.1 and 3 <= r["lon"] <= 19.5]
     placed = {q["name"] for q in points}
     elsewhere = [r for r in roasters_cfg if rcount.get(r["name"]) and r["name"] not in placed]
@@ -321,7 +321,8 @@ def main():
                "k": b["price_per_kg"], "c": b["per_cup"], "l": b["link"], "s": b["sponsored"], "t": b["taste"]}
               for b in beans if not b["decaf"]]
     (DIST / "static" / "finder.json").write_text(json.dumps(finder, ensure_ascii=False, separators=(",", ":")))
-    world = geo.world_map(origin_counts, pick["origin"] if pick else None)
+    world = geo.world_map(origin_counts, pick["origin"] if pick else None,
+                          {p["name"]: p["path"] for p in hubs["herkunft"]})
     europe = geo.roaster_map(points)
     strip = strip_chart(beans, top_origins)
     newest = [b for b in beans if b["new"]][:12]

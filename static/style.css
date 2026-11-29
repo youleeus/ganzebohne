@@ -165,3 +165,8 @@ table.beans{width:100%;border-collapse:collapse;font-size:.97rem;margin-bottom:1
 .spark path{fill:none;stroke:var(--crema);stroke-width:2}
 .spark circle{fill:var(--crema)}
 .spark text{fill:var(--muted);font:13px var(--sans)}
+
+.map a{cursor:pointer}
+.map a:focus-visible path,.map a:focus-visible circle{outline:none;stroke:var(--foam);stroke-width:2.5}
+.map a:hover .city circle{fill:var(--foam)}
+.origin-list{margin-bottom:.5rem}
