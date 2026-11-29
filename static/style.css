@@ -53,3 +53,8 @@ footer{margin-top:60px;padding:24px 0 40px;border-top:1px solid var(--line);colo
   .beans td:first-child::before{content:none}
   .beans .num{text-align:right}
 }
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 12px;text-decoration:none;font-size:.9rem}
+.chips a:hover{border-color:var(--accent)}
+a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}

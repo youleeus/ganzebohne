@@ -2,6 +2,9 @@
 {% from "_table.html" import bean_table %}
 {% block title %}Ganze Bohnen von Spezialitätenröstern im Preisvergleich – {{ site.name }}{% endblock %}
 {% block description %}{% if s %}{{ s.count }} Spezialitätenkaffees als ganze Bohne von {{ s.roasters }} Röstern im Vergleich: Preis pro Kilo, Herkunft, Aufbereitung. Wöchentlich aktualisiert.{% else %}{{ site.tagline }}{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":site.name,"url":site.base_url ~ "/","inLanguage":"de"}|tojson }}</script>
+{% endblock %}
 {% block content %}
 <section class="hero">
   <h1>Ganze Bohnen von Spezialitätenröstern, ehrlich verglichen</h1>
@@ -21,7 +24,7 @@
 {% if geisha %}
 <section>
   <h2>Geisha: die Rarität im Preisvergleich</h2>
-  <p>Aktuell {{ geisha|length }}{% if geisha|length == 8 %}+{% endif %} Geisha-Kaffees bei unseren Röstern, günstigster zuerst. <a href="/sorte/geisha/">Alle Geishas ansehen</a></p>
+  <p>Die günstigsten aktuellen Geisha-Kaffees unserer Röster. <a href="/sorte/geisha/">Alle Geishas ansehen</a></p>
   {{ bean_table(geisha) }}
 </section>
 {% endif %}

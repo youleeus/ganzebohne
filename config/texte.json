@@ -1,0 +1,32 @@
+{
+  "herkunft": {
+    "Äthiopien": "Äthiopien gilt als Ursprungsland des Arabica-Kaffees. Viele Kaffees stammen von kleinen Farmen, werden als „Heirloom“ bzw. regionale Landsorten gehandelt und sind häufig blumig und fruchtig.",
+    "Kenia": "Kenianische Kaffees werden meist gewaschen aufbereitet und oft nach Bohnengröße sortiert (AA, AB). Typisch sind eine lebhafte Säure und Noten von dunklen Beeren.",
+    "Kolumbien": "Kolumbien erntet in vielen Regionen zweimal im Jahr. Neben klassischen Varietäten wie Caturra und Castillo kommen von dort viele seltene Varietäten wie Pink Bourbon, Sidra oder Geisha.",
+    "Brasilien": "Brasilien ist der größte Kaffeeproduzent der Welt. Brasilianische Kaffees sind oft natural oder pulped natural aufbereitet und eher schokoladig und nussig, deshalb häufig Basis für Espresso.",
+    "Panama": "Panama ist vor allem durch Geisha-Kaffees aus der Region Boquete bekannt, die bei der Auktion „Best of Panama“ Rekordpreise erzielen.",
+    "Guatemala": "Guatemala baut Kaffee in mehreren Hochlandregionen an, etwa Antigua und Huehuetenango. Die Kaffees sind oft ausgewogen mit Schokoladen- und Fruchtnoten.",
+    "Costa Rica": "Costa Rica ist bekannt für viele kleine Aufbereitungsanlagen („Micro Mills“) und für Honey-Aufbereitungen, bei denen ein Teil des Fruchtfleischs an der Bohne trocknet.",
+    "Honduras": "Honduras gehört zu den größten Kaffeeproduzenten Mittelamerikas. Spezialitäten kommen oft aus höher gelegenen Regionen wie Santa Bárbara oder Marcala.",
+    "El Salvador": "El Salvador ist eng mit den Varietäten Bourbon und Pacamara verbunden; Pacamara ist eine in El Salvador gezüchtete Kreuzung aus Pacas und Maragogype.",
+    "Ruanda": "Ruanda produziert vor allem gewaschene Bourbon-Kaffees aus vielen kleinen Washing Stations. Die Kaffees sind häufig fruchtig und hell.",
+    "Peru": "Peru exportiert viel Bio-zertifizierten Kaffee. Spezialitäten stammen oft aus den Regionen Cajamarca, Amazonas oder Cusco.",
+    "Mexiko": "In Mexiko kommt Spezialitätenkaffee vor allem aus Chiapas, Oaxaca und Veracruz, oft von kleinbäuerlichen Betrieben."
+  },
+  "sorte": {
+    "Geisha": "Geisha (auch Gesha) stammt ursprünglich aus Äthiopien und wurde durch Farmen in Panama berühmt. Die Varietät ist für florale, teeartige Aromen bekannt und gehört zu den teuersten Kaffees der Welt.",
+    "Sidra": "Sidra ist eine seltene Varietät, die vor allem in Ecuador und Kolumbien angebaut wird und häufig sehr fruchtige, süße Kaffees ergibt.",
+    "Pink Bourbon": "Pink Bourbon ist eine vor allem in Kolumbien angebaute Varietät mit rosafarbenen Kirschen. Sie gilt als ertragsarm und aromatisch.",
+    "Pacamara": "Pacamara ist eine Kreuzung aus Pacas und Maragogype aus El Salvador. Die Bohnen sind auffällig groß.",
+    "Bourbon": "Bourbon ist eine der klassischen Arabica-Varietäten und Ausgangspunkt vieler späterer Züchtungen.",
+    "Heirloom": "Mit „Heirloom“ oder Landrace werden meist äthiopische Landsorten bezeichnet, deren genaue Varietät oft nicht einzeln bestimmt ist.",
+    "SL28/SL34": "SL28 und SL34 wurden in Kenia von den Scott Laboratories ausgewählt und prägen den typischen kenianischen Kaffee.",
+    "Typica": "Typica ist eine der ältesten kultivierten Arabica-Varietäten und Elternteil vieler heutiger Sorten.",
+    "Caturra": "Caturra ist eine kleinwüchsige Mutation von Bourbon und in Mittel- und Südamerika weit verbreitet."
+  },
+  "zubereitung": {
+    "Espresso": "Espressoröstungen sind meist etwas dunkler und für kurze Extraktion mit hohem Druck gedacht; sie eignen sich auch für Vollautomaten.",
+    "Filter": "Filterröstungen sind meist heller und betonen Säure und Fruchtnoten; gedacht für Handfilter, French Press oder Filtermaschine.",
+    "Omni": "Als Omni oder ohne eindeutige Angabe geführte Röstungen sind laut Röster für mehrere Zubereitungsarten geeignet oder nicht eindeutig zugeordnet."
+  }
+}

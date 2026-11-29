@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 SITE = json.loads((ROOT / "config/site.json").read_text())
 MIN = SITE["min_entries_per_page"]
+TEXTE = json.loads((ROOT / "config/texte.json").read_text())
+GRAMS_PER_CUP = 15
 
 
 def slug(s):
@@ -75,6 +77,7 @@ def main():
         aff = SITE.get("affiliate", {}).get(b["roaster_slug"])
         b["link"] = aff.replace("{url}", b["url"]) if aff else b["url"]
         b["sponsored"] = bool(aff)
+        b["per_cup"] = round(b["price_per_kg"] * GRAMS_PER_CUP / 1000, 2)
 
     groups = {
         "roester": defaultdict(list), "herkunft": defaultdict(list),
@@ -117,8 +120,11 @@ def main():
                 continue
             p = f"/{key}/{slug(name)}/"
             items = sorted(items, key=lambda b: b["price_per_kg"])
+            related = [{"name": n, "path": f"/{key}/{slug(n)}/"} for n, it in sorted(grp.items(), key=lambda x: -len(x[1]))
+                       if n != name and len(it) >= MIN][:8]
             render("list.html", p, kind=key, kind_label=labels[key], name=name,
-                   beans=items, s=summary(items))
+                   beans=items, s=summary(items), filters=len(items) >= 12,
+                   intro=TEXTE.get(key, {}).get(name), related=related)
             pages.append({"name": name, "path": p, "s": summary(items)})
         hubs[key] = pages
         render("hub.html", f"/{key}/", kind=key, kind_label=labels[key], pages=pages)

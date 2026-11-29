@@ -8,6 +8,9 @@
   'alle': 'Alle ganzen Bohnen im Preisvergleich'} %}
 {% block title %}{{ titles[kind] }} – {{ site.name }}{% endblock %}
 {% block description %}{{ s.count }} Kaffees{% if kind != 'roester' %} von {{ s.roasters }} Röstern{% endif %}, ab {{ s.low.price_per_kg|eur0 }} pro kg, Median {{ s.median|eur0 }}/kg. Stand {{ updated|de_date }}.{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":([{"@type":"ListItem","position":1,"name":"Start","item":site.base_url ~ "/"}] + ([{"@type":"ListItem","position":2,"name":kind_label,"item":site.base_url ~ "/" ~ kind ~ "/"}] if kind != 'alle' else []) + [{"@type":"ListItem","position":3 if kind != 'alle' else 2,"name":name,"item":site.base_url ~ path}])}|tojson }}</script>
+{% endblock %}
 {% block content %}
 <p class="crumbs"><a href="/">Start</a> › {% if kind != 'alle' %}<a href="/{{ kind }}/">{{ kind_label }}</a> › {% endif %}{{ name }}</p>
 <h1>{{ titles[kind] }}</h1>
@@ -16,7 +19,9 @@
   Der Median liegt bei {{ s.median|eur0 }} pro Kilo. Am günstigsten ist „{{ s.low.name }}“ von {{ s.low.roaster }} mit {{ s.low.price_per_kg|eur0 }}/kg, am teuersten „{{ s.high.name }}“ von {{ s.high.roaster }} mit {{ s.high.price_per_kg|eur0 }}/kg.
   Stand: {{ updated|de_date }}.
 </p>
+{% if intro %}<p>{{ intro }}</p>{% endif %}
 {{ bean_table(beans, filters=filters) }}
-<p class="muted small">Preis pro Kilo berechnet aus der kleinsten verfügbaren Packung. Versandkosten sind nicht enthalten.</p>
+<p class="muted small">Preis pro Kilo berechnet aus der kleinsten verfügbaren Packung, Preis pro Tasse mit 15 g Kaffee. Versandkosten sind nicht enthalten.</p>
+{% if related %}<h2>Weitere Seiten: {{ kind_label }}</h2><p class="chips">{% for r in related %}<a href="{{ r.path }}">{{ r.name }}</a>{% endfor %}</p>{% endif %}
 {% endblock %}
 {% block scripts %}{% if filters %}<script src="/static/filter.js"></script>{% endif %}{% endblock %}
