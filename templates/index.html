@@ -12,7 +12,7 @@
   <div class="pick">
     <p class="pick-kicker">Kaffee der Woche</p>
     <p class="pick-origin">{{ pick.origin if pick.origin not in ('Blend', 'Unbekannt') else pick.roaster }}</p>
-    <p class="pick-name">{{ pick.name }}</p>
+    <p class="pick-name"><a href="{{ pick.page }}">{{ pick.name }}</a></p>
     <dl class="label">
       <div><dt>Röster</dt><dd><a href="/roester/{{ pick.roaster|slug }}/">{{ pick.roaster }}</a></dd></div>
       {% if pick.varieties %}<div><dt>Varietät</dt><dd>{{ pick.varieties|join(', ') }}</dd></div>{% endif %}
@@ -92,6 +92,14 @@
     </ul>
   </div>
 </section>
+
+{% if gear_pages %}
+<section class="wrap" aria-labelledby="gear-h">
+  <h2 id="gear-h">Ausrüstung</h2>
+  <p class="lede">Mühlen, Handfilter und Siebträger aus den Shops derselben Röstereien. Nicht getestet, nach Preis sortiert. Für den Vollautomaten haben wir einen eigenen <a href="/ratgeber/bohnen-fuer-vollautomaten/">Ratgeber mit passenden Bohnen</a>.</p>
+  <ul class="origin-list">{% for p in gear_pages %}<li><a href="{{ p.path }}">{{ p.name }}</a> <span>ab {{ p.lo|eur }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
 
 {% if newest %}
 <section class="wrap" aria-labelledby="new-h">

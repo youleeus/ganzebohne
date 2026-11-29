@@ -18,7 +18,7 @@
 <tbody>
 {% for b in beans %}
 <tr data-roaster="{{ b.roaster }}" data-text="{{ (b.name ~ ' ' ~ b.roaster ~ ' ' ~ b.varieties|join(' '))|lower }}" data-origin="{{ b.origin }}" data-use="{{ b.use|join(',') }}" data-process="{{ b.process }}" data-ppk="{{ b.price_per_kg }}">
-  <td data-l="Kaffee"><strong>{{ b.name }}</strong><br><a class="muted" href="/roester/{{ b.roaster|slug }}/">{{ b.roaster }}</a>{% if b.new %} <span class="tag new">neu</span>{% endif %}{% if b.decaf %} <span class="tag">entkoffeiniert</span>{% endif %}</td>
+  <td data-l="Kaffee"><a class="tname" href="{{ b.page }}">{{ b.name }}</a><br><a class="muted" href="/roester/{{ b.roaster|slug }}/">{{ b.roaster }}</a>{% if b.new %} <span class="tag new">neu</span>{% endif %}{% if b.decaf %} <span class="tag">entkoffeiniert</span>{% endif %}</td>
   <td data-l="Herkunft">{{ b.origin }}</td>
   <td data-l="Aufbereitung">{{ b.process }}</td>
   <td data-l="Varietät">{{ b.varieties|join(', ') or '–' }}</td>
@@ -34,7 +34,7 @@
 
 {% macro bean_rows(beans) %}
 {% for b in beans %}<li class="bean">
-  <div class="bean-main"><a class="bean-name" href="{{ b.link }}" target="_blank" rel="{{ 'sponsored ' if b.sponsored else '' }}nofollow noopener">{{ b.name }}</a>
+  <div class="bean-main"><a class="bean-name" href="{{ b.page }}">{{ b.name }}</a>
   <span class="bean-meta">{{ b.roaster }}{% if b.origin not in ('Blend', 'Unbekannt') %}, {{ b.origin }}{% endif %}{% if b.process != '–' %}, {{ b.process }}{% endif %}</span>{% if b.sponsored %} <span class="tag ad">Anzeige</span>{% endif %}</div>
   <div class="bean-price"><span class="kg">{{ b.price_per_kg|eur0 }}/kg</span><span class="cupp">{{ b.per_cup|eur }} pro Tasse</span></div>
 </li>{% endfor %}

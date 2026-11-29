@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ cat }} für Spezialitätenkaffee im Preisvergleich | {{ site.name }}{% endblock %}
+{% block description %}{{ items|length }} {{ cat }} aus {{ shops }} Shops von Spezialitätenröstereien, von {{ lo|eur }} bis {{ hi|eur }}. Stand {{ updated|de_date }}.{% endblock %}
+{% block content %}
+<section class="page wrap">
+<p class="crumbs"><a href="/">Start</a> / <a href="/ausruestung/">Ausrüstung</a> / {{ cat }}</p>
+<h1>{{ cat }} für Spezialitätenkaffee</h1>
+<p class="lede">{{ items|length }} Angebote aus {{ shops }} Röstereishops, von {{ lo|eur }} bis {{ hi|eur }}. Wir haben die Geräte nicht getestet und sortieren nach Preis.</p>
+{% if intro %}<p class="prose">{{ intro }}</p>{% endif %}
+<ul class="beans">{% for g in items %}<li class="bean"><div class="bean-main"><a class="bean-name" href="{{ g.link }}" target="_blank" rel="{{ 'sponsored ' if g.sponsored else '' }}nofollow noopener">{{ g.name }}</a><span class="bean-meta">bei {{ g.roaster }}</span>{% if g.sponsored %} <span class="tag ad">Anzeige</span>{% endif %}</div><div class="bean-price"><span class="kg">{{ g.price|eur }}</span></div></li>{% endfor %}</ul>
+</section>
+{% endblock %}

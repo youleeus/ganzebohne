@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Suche | {{ site.name }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+<section class="page wrap">
+<h1>Suche</h1>
+<form class="searchbig" action="/suche/" role="search"><label for="sq" class="vh">Kaffee, Rösterei, Herkunft oder Gerät</label><input id="sq" name="q" type="search" placeholder="Zum Beispiel Geisha, Äthiopien oder Comandante" autocomplete="off"></form>
+<div id="sr" aria-live="polite"></div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/search.js" defer></script>{% endblock %}

@@ -86,6 +86,55 @@ EQUIPMENT_TYPES = ["zubehör", "zubehor", "equipment", "accessor", "merch", "bre
 COFFEE_HINTS = ["kaffee", "coffee", "espresso", "filter", "bohne", "beans", "omni"]
 
 
+GEAR = {
+    "Mühlen": ["mühle", "grinder", "comandante", "timemore", "1zpresso", "kinu", "fellow ode", "eureka", "niche zero", "baratza", "mahlkönig", "df64", "lagom"],
+    "Siebträger": ["siebträger", "espressomaschine", "espresso machine", "lelit", "rancilio", "profitec", "la marzocco", "ascaso", "rocket espresso", "bezzera", "decent", "flair", "la pavoni", "ecm "],
+    "Handfilter": ["dripper", "v60", "kalita", "chemex", "aeropress", "orea", "origami", "clever", "handfilter", "pour over", "french press", "moka", "bialetti", "hario switch"],
+    "Waagen": ["waage", "scale", "acaia", "brewista"],
+    "Wasserkocher": ["wasserkocher", "kettle", "stagg"],
+}
+GEAR_EXCLUDE = ["filterpapier", "filter paper", "papers", "papierfilter", "ersatzteil", "spare", "dichtung", "gasket",
+                "reiniger", "cleaner", "bürste", "brush", "gutschein", "kurs", "workshop", "shirt", "tasse", "cup ",
+                "deckel", "lid", "duschsieb", "shower", "o-ring", "abo", "geschenk", "bundle", "set "]
+
+
+def parse_gear(p, roaster):
+    title = html.unescape(p.get("title", "")).strip()
+    tags = p.get("tags") or []
+    if isinstance(tags, str):
+        tags = [t.strip() for t in tags.split(",")]
+    head = " " + " ".join([title, p.get("product_type") or "", " ".join(tags)]).lower() + " "
+    t = " " + title.lower() + " "
+    if any(x in t for x in GEAR_EXCLUDE):
+        return None
+    cat = next((c for c, keys in GEAR.items() if any(k in t for k in keys)), None)
+    if not cat:
+        cat = next((c for c, keys in GEAR.items() if any(k in head for k in keys)), None)
+    if not cat:
+        return None
+    prices = []
+    avail = False
+    for v in p.get("variants", []):
+        try:
+            prices.append(float(v.get("price")))
+        except (TypeError, ValueError):
+            pass
+        avail = avail or bool(v.get("available", True))
+    prices = [x for x in prices if x > 0]
+    if not prices:
+        return None
+    price = min(prices)
+    floor = {"Mühlen": 40, "Siebträger": 150, "Handfilter": 10, "Waagen": 20, "Wasserkocher": 25}[cat]
+    if price < floor:
+        return None
+    return {
+        "id": f"{slug(roaster['name'])}/{p.get('handle')}",
+        "name": title, "roaster": roaster["name"], "roaster_slug": slug(roaster["name"]),
+        "url": f"{roaster['url']}/products/{p.get('handle')}",
+        "category": cat, "price": price, "available": avail,
+    }
+
+
 def find(text, table):
     return [label for label, keys in table.items() if any(k in text for k in keys)]
 
@@ -213,10 +262,17 @@ def fetch_roaster(r):
             b = parse_product(p, r)
             if b:
                 beans.append(b)
+            else:
+                g = parse_gear(p, r)
+                if g:
+                    GEAR_FOUND.append(g)
         if len(prods) < 250:
             break
         time.sleep(1.5)
     return beans, "ok"
+
+
+GEAR_FOUND = []
 
 
 def main():
@@ -252,6 +308,9 @@ def main():
     hist = {b["id"]: b["price_per_kg"] for b in unique}
     (ROOT / f"data/history/{TODAY}.json").write_text(json.dumps(hist, ensure_ascii=False))
     (ROOT / "data/fetch_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
+    gear = list({g["id"]: g for g in GEAR_FOUND}.values())
+    (ROOT / "data/gear.json").write_text(json.dumps({"updated": TODAY, "gear": sorted(gear, key=lambda g: (g["category"], g["price"]))}, ensure_ascii=False, indent=1))
+    print(f"{len(gear)} Ausrüstungsartikel.")
     print(f"\n{len(unique)} Bohnen von {sum(1 for x in report if x['beans'])} Röstern.")
     return 0
 

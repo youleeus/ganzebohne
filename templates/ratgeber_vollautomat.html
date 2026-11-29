@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_table.html" import bean_rows %}
+{% block title %}Bohnen für den Vollautomaten: Spezialitätenkaffee bis 50 € pro Kilo | {{ site.name }}{% endblock %}
+{% block description %}{{ s.count }} Spezialitätenkaffees für den Vollautomaten bis 50 € pro Kilo, ab {{ s.low.price_per_kg|eur0 }}. Schokoladig oder ausgewogen, als Espresso geröstet. Stand {{ updated|de_date }}.{% endblock %}
+{% block content %}
+<section class="page wrap">
+<p class="crumbs"><a href="/">Start</a> / Ratgeber</p>
+<h1>Bohnen für den Vollautomaten</h1>
+<p class="lede">Ein Drittel der Haushalte in Deutschland hat einen Vollautomaten. Die meisten laufen mit Supermarktbohnen, obwohl gute Röstereien schon ab {{ s.low.price_per_kg|eur0 }} pro Kilo liefern, das sind {{ (s.low.price_per_kg * 15 / 1000)|eur }} pro Tasse.</p>
+<div class="prose">
+<p>Vollautomaten mahlen grob genug, dass mittlere Espressoröstungen gut funktionieren. Sehr helle Filterröstungen schmecken darin oft sauer. Sehr dunkle, ölig glänzende Bohnen können mit der Zeit das Mahlwerk verkleben. Hier stehen deshalb nur Kaffees, die als Espresso oder für alle Zubereitungen geröstet sind, eher schokoladig oder ausgewogen schmecken und höchstens 50 € pro Kilo kosten.</p>
+</div>
+<h2 class="sub">Die {{ beans|length }} günstigsten Treffer</h2>
+<ul class="beans">{{ bean_rows(beans) }}</ul>
+{% if mills %}<h2 class="sub">Lieber selbst mahlen?</h2><p class="prose">Wer vom Vollautomaten zum Siebträger wechseln will, braucht vor allem eine gute Mühle. <a href="/ausruestung/muehlen/">Alle Mühlen vergleichen</a></p>{% endif %}
+</section>
+{% endblock %}

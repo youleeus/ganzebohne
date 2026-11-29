@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "_table.html" import bean_rows %}
+{% block title %}{{ b.name }} von {{ b.roaster }}: Preis pro Kilo und Tasse | {{ site.name }}{% endblock %}
+{% block description %}{{ b.name }} von {{ b.roaster }}{% if b.origin not in ('Blend','Unbekannt') %} aus {{ b.origin }}{% endif %}: {{ b.price|eur }} für {{ b.grams }} g, also {{ b.price_per_kg|eur0 }} pro Kilo oder {{ b.per_cup|eur }} pro Tasse. Stand {{ updated|de_date }}.{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":site.base_url ~ "/"},{"@type":"ListItem","position":2,"name":b.roaster,"item":site.base_url ~ "/roester/" ~ (b.roaster|slug) ~ "/"},{"@type":"ListItem","position":3,"name":b.name,"item":site.base_url ~ path}]}|tojson }}</script>
+{% endblock %}
+{% block content %}
+<section class="page wrap">
+  <p class="crumbs"><a href="/">Start</a> / <a href="/roester/{{ b.roaster|slug }}/">{{ b.roaster }}</a> / {{ b.name }}</p>
+  <div class="bean-head">
+    <div>
+      {% if b.origin not in ('Blend','Unbekannt') %}<p class="pick-kicker"><a href="/herkunft/{{ b.origin|slug }}/">{{ b.origin }}</a></p>{% endif %}
+      <h1>{{ b.name }}</h1>
+      <p class="lede">Geröstet von <a href="/roester/{{ b.roaster|slug }}/">{{ b.roaster }}</a>. Nach Herkunft und Aufbereitung eher {{ b.taste }}{% if b.taste == 'ausgewogen' %} im Geschmack{% endif %}. Das ist eine Einschätzung aus den Daten, keine Verkostung.</p>
+      <p><a class="btn" href="{{ b.link }}" target="_blank" rel="{{ 'sponsored ' if b.sponsored else '' }}nofollow noopener">Beim Röster ansehen</a>{% if b.sponsored %} <span class="tag ad">Anzeige</span>{% endif %}</p>
+    </div>
+    <dl class="label">
+      {% if b.origin not in ('Blend','Unbekannt') %}<div><dt>Herkunft</dt><dd>{{ b.origin }}</dd></div>{% endif %}
+      {% if b.varieties %}<div><dt>Varietät</dt><dd>{{ b.varieties|join(', ') }}</dd></div>{% endif %}
+      {% if b.process != '–' %}<div><dt>Aufbereitung</dt><dd>{{ b.process }}</dd></div>{% endif %}
+      <div><dt>Zubereitung</dt><dd>{{ b.use|join(', ') }}</dd></div>
+      <div><dt>Packung</dt><dd>{{ b.price|eur }} für {{ b.grams }} g</dd></div>
+      <div><dt>Pro Kilo</dt><dd>{{ b.price_per_kg|eur0 }}</dd></div>
+      <div class="cup"><dt>Pro Tasse</dt><dd>{{ b.per_cup|eur }}</dd></div>
+    </dl>
+  </div>
+  {% if spark %}<h2 class="sub">Preisverlauf</h2><figure class="chart">{{ spark|safe }}</figure>{% endif %}
+  {% if intro %}<h2 class="sub">Kaffee aus {{ b.origin }}</h2><p class="prose">{{ intro }}</p>{% endif %}
+  {% if gear_match %}<h2 class="sub">Das passt dazu</h2>
+  <p class="muted">Für {{ b.use[0] if b.use[0] != 'Omni' else 'Filter und Espresso' }} gedacht. Diese Geräte gibt es gerade in den Shops unserer Röstereien.</p>
+  <ul class="beans">{% for g in gear_match %}<li class="bean"><div class="bean-main"><a class="bean-name" href="{{ g.link }}" target="_blank" rel="{{ 'sponsored ' if g.sponsored else '' }}nofollow noopener">{{ g.name }}</a><span class="bean-meta">{{ g.category }}, bei {{ g.roaster }}</span>{% if g.sponsored %} <span class="tag ad">Anzeige</span>{% endif %}</div><div class="bean-price"><span class="kg">{{ g.price|eur }}</span></div></li>{% endfor %}</ul>{% endif %}
+  {% if similar %}<h2 class="sub">Ähnliche Kaffees</h2><ul class="beans">{{ bean_rows(similar) }}</ul>{% endif %}
+  <p class="muted small">Preis und Verfügbarkeit vom {{ updated|de_date }}. Maßgeblich ist der Shop von {{ b.roaster }}.</p>
+</section>
+{% endblock %}

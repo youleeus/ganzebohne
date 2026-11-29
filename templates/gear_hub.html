@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Ausrüstung für Spezialitätenkaffee: Mühlen, Handfilter, Siebträger | {{ site.name }}{% endblock %}
+{% block content %}
+<section class="page wrap">
+<p class="crumbs"><a href="/">Start</a> / Ausrüstung</p>
+<h1>Ausrüstung für gute Bohnen</h1>
+<p class="lede">Mühlen, Handfilter, Siebträger und mehr aus den Shops der Röstereien, die wir vergleichen. Die Geräte haben wir nicht getestet, die Liste ist nach Preis sortiert.</p>
+<ul class="beans">{% for p in pages %}<li class="bean"><div class="bean-main"><a class="bean-name" href="{{ p.path }}">{{ p.name }}</a><span class="bean-meta">{{ p.count }} Angebote</span></div><div class="bean-price"><span class="kg">ab {{ p.lo|eur }}</span></div></li>{% else %}<li class="muted">Gerade gibt es zu wenige Angebote.</li>{% endfor %}</ul>
+</section>
+{% endblock %}

@@ -20,14 +20,16 @@
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="/">GanzeBohne</a>
+    <a class="brand" href="/" aria-label="GanzeBohne, zur Startseite"><span aria-hidden="true">Ganze B<svg class="o-bean" viewBox="0 0 40 56" aria-hidden="true"><g transform="rotate(-18 20 28)"><ellipse cx="20" cy="28" rx="15" ry="21" fill="currentColor"/><path d="M19 8c-6 7-6 13 1 20s7 13 1 20" fill="none" stroke="#000" stroke-width="3.6" stroke-linecap="round"/></g></svg>hne</span></a>
     <nav aria-label="Hauptnavigation">
       <a href="/bohnen/"{% if path == '/bohnen/' %} aria-current="page"{% endif %}>Alle Bohnen</a>
       <a href="/herkunft/"{% if path.startswith('/herkunft/') %} aria-current="page"{% endif %}>Herkunft</a>
       <a href="/sorte/"{% if path.startswith('/sorte/') %} aria-current="page"{% endif %}>Varietät</a>
       <a href="/roester/"{% if path.startswith('/roester/') %} aria-current="page"{% endif %}>Röster</a>
+      <a href="/ausruestung/"{% if path.startswith('/ausruestung/') %} aria-current="page"{% endif %}>Ausrüstung</a>
       <a href="/marktueberblick/"{% if path == '/marktueberblick/' %} aria-current="page"{% endif %}>Preise</a>
     </nav>
+    <form class="hsearch" action="/suche/" role="search"><label for="hq" class="vh">Suchen</label><input id="hq" name="q" type="search" placeholder="Suchen"></form>
   </div>
 </header>
 <main id="inhalt">
@@ -35,7 +37,7 @@
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="brand small">GanzeBohne</p>
+    <p class="lockup"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#d6b07e"/><g transform="rotate(-32 32 32)"><ellipse cx="32" cy="32" rx="14" ry="20" fill="#000"/><path d="M31 13c-5 6-5 12 1 19s6 13 1 19" fill="none" stroke="#d6b07e" stroke-width="3.6" stroke-linecap="round"/></g></svg><span>Ganze<br>Bohne</span></p>
     <p>Wir verkaufen keinen Kaffee und nehmen kein Geld für Platzierungen. Die Daten stammen aus den Shops der Röstereien und werden jeden Montag neu abgerufen, zuletzt am {{ updated|de_date }}. Maßgeblich sind immer Preis und Angaben im Shop.{% if site.affiliate %} Links mit dem Hinweis „Anzeige“ sind Partnerlinks: Kaufst du darüber, bekommen wir eine Provision, dein Preis bleibt gleich.{% endif %}</p>
     <ul class="foot-links">
       <li><a href="{{ site.instagram }}" rel="me noopener" target="_blank">Instagram</a></li>

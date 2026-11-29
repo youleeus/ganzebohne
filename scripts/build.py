@@ -130,6 +130,57 @@ def strip_chart(beans, origins, width=760):
     return "".join(out)
 
 
+def history_series():
+    series = defaultdict(list)
+    for f in sorted((ROOT / "data/history").glob("*.json")):
+        try:
+            data = json.loads(f.read_text())
+        except Exception:
+            continue
+        for k, v in data.items():
+            series[k].append((f.stem, v))
+    return series
+
+
+def sparkline(points, width=520, height=120):
+    if len(points) < 2:
+        return ""
+    vals = [v for _, v in points]
+    lo, hi = min(vals), max(vals)
+    pad = (hi - lo) * 0.15 or 1
+    lo, hi = lo - pad, hi + pad
+    n = len(points)
+    xy = [(30 + i * (width - 60) / (n - 1), 15 + (hi - v) / (hi - lo) * (height - 45)) for i, (_, v) in enumerate(points)]
+    path = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in xy)
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5"><title>{de_date(d)}: {eur0(v)}/kg</title></circle>' for (x, y), (d, v) in zip(xy, points))
+    first, last = points[0], points[-1]
+    return (f'<svg class="spark" viewBox="0 0 {width} {height}" role="img" aria-label="Preisverlauf pro Kilo">'
+            f'<path d="{path}"/>{dots}<text x="30" y="{height - 6}">{de_date(first[0])}</text>'
+            f'<text x="{width - 30}" y="{height - 6}" text-anchor="end">{de_date(last[0])}</text></svg>')
+
+
+def load_gear():
+    p = ROOT / "data/gear.json"
+    if not p.exists():
+        return []
+    items = [g for g in json.loads(p.read_text()).get("gear", []) if g.get("available", True)]
+    for g in items:
+        aff = SITE.get("affiliate", {}).get(g["roaster_slug"])
+        g["link"] = aff.replace("{url}", g["url"]) if aff else g["url"]
+        g["sponsored"] = bool(aff)
+    return items
+
+
+GEAR_FOR_USE = {"Espresso": ["Mühlen", "Siebträger"], "Filter": ["Mühlen", "Handfilter"], "Omni": ["Mühlen", "Handfilter"]}
+GEAR_TEXT = {
+    "Mühlen": "Frisch gemahlen schmeckt Kaffee deutlich aromatischer. Für Spezialitätenkaffee lohnt sich eine Mühle mit Kegel- oder Scheibenmahlwerk, mit Handmühlen fängt man günstig an.",
+    "Siebträger": "Siebträgermaschinen holen aus hellen Espressoröstungen am meisten heraus, verlangen aber eine gute Mühle und etwas Übung.",
+    "Handfilter": "Handfilter, Aeropress und Co. sind der günstigste Weg zu klarem, aromatischem Filterkaffee.",
+    "Waagen": "Eine Feinwaage mit Timer macht Rezepte wiederholbar, egal ob Espresso oder Filter.",
+    "Wasserkocher": "Wasserkocher mit Schwanenhals und Temperaturwahl machen das Aufgießen beim Handfilter gleichmäßiger.",
+}
+
+
 def main():
     data = load()
     updated = data["updated"]
@@ -142,6 +193,9 @@ def main():
         b["new"] = (upd_date - dt.date.fromisoformat(b.get("first_seen", updated))).days <= 7 and bool(prev)
         aff = SITE.get("affiliate", {}).get(b["roaster_slug"])
         b["link"] = aff.replace("{url}", b["url"]) if aff else b["url"]
+        if b["name"].isupper():
+            b["name"] = " ".join(w if len(w) <= 3 and w.isalpha() and w in ("DE", "XL") else w.capitalize() for w in b["name"].split())
+        b["page"] = f"/bohne/{b['roaster_slug']}/{slug(b['id'].split('/', 1)[1])}/"
         b["sponsored"] = bool(aff)
         b["per_cup"] = round(b["price_per_kg"] * GRAMS_PER_CUP / 1000, 2)
         b["taste"] = taste(b)
@@ -212,6 +266,46 @@ def main():
            ups=sorted([b for b in changes if b["change"] > 0], key=lambda b: -b["change"])[:10],
            downs=sorted([b for b in changes if b["change"] < 0], key=lambda b: b["change"])[:10])
 
+    gear = load_gear()
+    gear_by_cat = defaultdict(list)
+    for g in gear:
+        gear_by_cat[g["category"]].append(g)
+    gear_pages = []
+    for cat, items in sorted(gear_by_cat.items()):
+        if len(items) < 3:
+            continue
+        items = sorted(items, key=lambda g: g["price"])
+        p = f"/ausruestung/{slug(cat)}/"
+        render("gear.html", p, cat=cat, items=items, intro=GEAR_TEXT.get(cat), lo=items[0]["price"], hi=items[-1]["price"],
+               shops=len({g["roaster"] for g in items}))
+        gear_pages.append({"name": cat, "path": p, "count": len(items), "lo": items[0]["price"]})
+    render("gear_hub.html", "/ausruestung/", pages=gear_pages)
+    gear_pages_set = {g["name"] for g in gear_pages}
+
+    series = history_series()
+    for b in beans:
+        same = sorted((x for x in beans if x is not b and x["origin"] == b["origin"] and b["origin"] not in ("Blend", "Unbekannt")),
+                      key=lambda x: abs(x["price_per_kg"] - b["price_per_kg"]))[:4]
+        if len(same) < 4:
+            same += sorted((x for x in beans if x is not b and x not in same and x["taste"] == b["taste"]),
+                           key=lambda x: abs(x["price_per_kg"] - b["price_per_kg"]))[:4 - len(same)]
+        match = []
+        for cat in GEAR_FOR_USE.get(b["use"][0], ["Mühlen"]):
+            if cat in gear_by_cat:
+                match += sorted(gear_by_cat[cat], key=lambda g: g["price"])[:2]
+        render("bean.html", b["page"], b=b, similar=same, gear_match=match, gear_pages=gear_pages_set,
+               spark=sparkline(series.get(b["id"], [])), intro=TEXTE.get("herkunft", {}).get(b["origin"]))
+
+    vollautomat = sorted((b for b in beans if (set(b["use"]) & {"Espresso", "Omni"}) and b["taste"] != "fruchtig"
+                          and b["price_per_kg"] <= 50 and not b["decaf"]), key=lambda b: b["price_per_kg"])
+    if len(vollautomat) >= MIN:
+        render("ratgeber_vollautomat.html", "/ratgeber/bohnen-fuer-vollautomaten/", beans=vollautomat[:24], s=summary(vollautomat),
+               mills=sorted(gear_by_cat.get("Mühlen", []), key=lambda g: g["price"])[:3])
+    search = [{"n": b["name"], "r": b["roaster"], "o": b["origin"], "k": b["price_per_kg"], "u": b["page"], "t": "Kaffee"} for b in beans]
+    search += [{"n": g["name"], "r": g["roaster"], "o": g["category"], "k": g["price"], "u": g["link"], "t": g["category"]} for g in gear]
+    (DIST / "static" / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")))
+    render("search.html", "/suche/")
+
     origin_counts = {k: len(v) for k, v in groups["herkunft"].items()}
     roasters_cfg = json.loads((ROOT / "config/roasters.json").read_text())
     rcount = {}
@@ -234,7 +328,7 @@ def main():
     geisha = sorted(groups["sorte"].get("Geisha", []), key=lambda b: b["price_per_kg"])
     render("index.html", "/", s=summary(beans), newest=newest, geisha=geisha[:6], hubs=hubs, pick=pick,
            world=world, europe=europe, strip=strip, elsewhere=elsewhere, rcount=rcount,
-           origin_counts=sorted(origin_counts.items(), key=lambda x: -x[1]))
+           origin_counts=sorted(origin_counts.items(), key=lambda x: -x[1]), gear_pages=gear_pages)
     for page in ("ueber", "impressum", "datenschutz"):
         render(f"{page}.html", f"/{page}/")
     (DIST / "404.html").write_text(env.get_template("404.html").render(**common, path="/404"))
@@ -242,7 +336,7 @@ def main():
     if indexable:
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['base_url']}/sitemap.xml\n")
         sm = "".join(f"<url><loc>{SITE['base_url']}{u}</loc><lastmod>{updated}</lastmod></url>"
-                     for u in urls if u not in ("/impressum/", "/datenschutz/"))
+                     for u in urls if u not in ("/impressum/", "/datenschutz/", "/suche/"))
         (DIST / "sitemap.xml").write_text(
             f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     else:
