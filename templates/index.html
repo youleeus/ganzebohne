@@ -3,7 +3,7 @@
 {% block title %}Ganze Bohnen von Spezialitätenröstern im Preisvergleich | {{ site.name }}{% endblock %}
 {% block description %}{% if s %}{{ s.count }} Spezialitätenkaffees von {{ s.roasters }} Röstereien im Vergleich: Preis pro Kilo und pro Tasse, Herkunft, Aufbereitung. Jede Woche aktualisiert.{% else %}{{ site.tagline }}{% endif %}{% endblock %}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":site.name,"url":site.base_url ~ "/","inLanguage":"de"}|tojson }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":site.name,"url":site.base_url ~ "/","inLanguage":"de","publisher":{"@type":"Organization","name":site.name,"url":site.base_url ~ "/","logo":site.base_url ~ "/static/icon-512.png","sameAs":[site.instagram]}}|tojson }}</script>
 {% endblock %}
 {% block content %}
 <section class="hero wrap">

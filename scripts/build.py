@@ -170,6 +170,8 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copytree(ROOT / "static", DIST / "static")
+    for f in (ROOT / "root").iterdir():  # Dateien, die im Wurzelverzeichnis liegen müssen
+        shutil.copy(f, DIST / f.name)
     urls = []
 
     def render(tpl, path, **ctx):

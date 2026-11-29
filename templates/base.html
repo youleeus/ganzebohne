@@ -11,7 +11,9 @@
 <link rel="preload" href="/static/fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/static/fonts/karla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
 {% block head %}{% endblock %}
 </head>
 <body>
@@ -36,6 +38,7 @@
     <p class="brand small">GanzeBohne</p>
     <p>Wir verkaufen keinen Kaffee und nehmen kein Geld für Platzierungen. Die Daten stammen aus den Shops der Röstereien und werden jeden Montag neu abgerufen, zuletzt am {{ updated|de_date }}. Maßgeblich sind immer Preis und Angaben im Shop.{% if site.affiliate %} Links mit dem Hinweis „Anzeige“ sind Partnerlinks: Kaufst du darüber, bekommen wir eine Provision, dein Preis bleibt gleich.{% endif %}</p>
     <ul class="foot-links">
+      <li><a href="{{ site.instagram }}" rel="me noopener" target="_blank">Instagram</a></li>
       <li><a href="/ueber/">So entstehen die Daten</a></li>
       <li><a href="/impressum/">Impressum</a></li>
       <li><a href="/datenschutz/">Datenschutz</a></li>
