@@ -70,7 +70,7 @@ VARIETIES = {
 EXCLUDE = [
     "abo", "subscription", "gutschein", "gift card", "giftcard", "voucher", "tasse", "becher",
     "mug", "mühle", "grinder", "filterpapier", "filter paper", "kapsel", "capsule", "drip bag",
-    "dripbag", "merch", "shirt", "tote", "kurs", "course", "workshop", "tasting box", "probier",
+    "dripbag", "drip coffee bags", "drip bags", "merch", "shirt", "tote", "kurs", "course", "workshop", "tasting box", "probier",
     "sample", "set", "box", "bundle", "kalender", "calendar", "instant", "cold brew can", "tee ",
     "tea", "chocolate", "schokolade", "waage", "scale", "kettle", "wasserkocher", "dripper",
     "siebträger", "portafilter", "sieb", "tds", "meter", "pitcher", "brush", "bürste", "paper",
@@ -101,6 +101,14 @@ def grams_of(variant, product_title=""):
                 return g
     g = variant.get("grams") or 0
     return g if 80 <= g <= 1100 else 0
+
+
+def varieties_of(head, body):
+    found = find(" " + head + " ", VARIETIES)
+    if found:
+        return found[:3]
+    snippets = " ".join(m.group(0) for m in re.finditer(r"(variet\w*|varietal|sorte)\W{0,5}.{0,60}", body))
+    return find(" " + snippets + " ", VARIETIES)[:3]
 
 
 def get_json(url):
@@ -180,7 +188,7 @@ def parse_product(p, roaster):
         "origin": origins[0] if len(origins) == 1 else ("Blend" if origins else "Unbekannt"),
         "origins": origins,
         "process": (find(full, PROCESSES) or ["–"])[0],
-        "varieties": find(full, VARIETIES)[:3],
+        "varieties": varieties_of(head, body.lower()),
         "use": use,
         "grams": best["grams"],
         "price": best["price"],
