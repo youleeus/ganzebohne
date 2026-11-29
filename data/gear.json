@@ -2,126 +2,6 @@
  "updated": "2026-11-29",
  "gear": [
   {
-   "id": "elbgold/chemex-filter-full-circle",
-   "name": "CHEMEX FILTER FULL CIRCLE",
-   "roaster": "Elbgold",
-   "roaster_slug": "elbgold",
-   "url": "https://elbgold.com/products/chemex-filter-full-circle",
-   "category": "Handfilter",
-   "price": 10.9,
-   "available": true
-  },
-  {
-   "id": "kaffeemacher/flhor-cafe-creme",
-   "name": "Flhor, Café Crème aus Honduras",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/flhor-cafe-creme",
-   "category": "Handfilter",
-   "price": 11.2,
-   "available": true
-  },
-  {
-   "id": "cabana-roasters/kalita-wave-filters-white",
-   "name": "KALITA | WAVE filters white",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "url": "https://cabanaroasters.de/products/kalita-wave-filters-white",
-   "category": "Handfilter",
-   "price": 11.5,
-   "available": true
-  },
-  {
-   "id": "the-barn/origami-dripper-holder",
-   "name": "ORIGAMI DRIPPER HOLDER",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/origami-dripper-holder",
-   "category": "Handfilter",
-   "price": 11.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/sure-shot-espresso",
-   "name": "SURE SHOT, BRAZIL, NATURAL",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/sure-shot-espresso",
-   "category": "Handfilter",
-   "price": 12.9,
-   "available": true
-  },
-  {
-   "id": "cabana-roasters/origami-filterhalter",
-   "name": "ORIGAMI | FILTERHALTER",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "url": "https://cabanaroasters.de/products/origami-filterhalter",
-   "category": "Handfilter",
-   "price": 13.0,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/nudist-blend-espresso-blend-250gr",
-   "name": "NUDIST BLEND, NATURAL ESPRESSO BLEND",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/nudist-blend-espresso-blend-250gr",
-   "category": "Handfilter",
-   "price": 13.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/aeropress-filter-xl",
-   "name": "AEROPRESS FILTER XL",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-filter-xl",
-   "category": "Handfilter",
-   "price": 13.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/paninaro",
-   "name": "PANINARO, COLOMBIA, WASHED",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/paninaro",
-   "category": "Handfilter",
-   "price": 14.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/dark-knight-organic",
-   "name": "DARK KNIGHT, PERU, WASHED, ORGANIC",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/dark-knight-organic",
-   "category": "Handfilter",
-   "price": 14.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/decaf-de-cana-colombia-decaf",
-   "name": "DECAF DE CAÑA, COLOMBIA, SUGARCANE DECAF",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/decaf-de-cana-colombia-decaf",
-   "category": "Handfilter",
-   "price": 14.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/coffee-dripper-v60-02-ceramic",
-   "name": "Hario V60 Dripper - Ceramic 02",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/coffee-dripper-v60-02-ceramic",
-   "category": "Handfilter",
-   "price": 14.9,
-   "available": true
-  },
-  {
    "id": "the-barn/hario-v60-candy-edition",
    "name": "HARIO V60 CANDY EDITION 02",
    "roaster": "The Barn",
@@ -132,16 +12,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/snap-029-dripper",
-   "name": "Snap 029 Brewer",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/snap-029-dripper",
-   "category": "Handfilter",
-   "price": 16.0,
-   "available": true
-  },
-  {
    "id": "five-elephant/aeropress-championship-coffee",
    "name": "German Aeropress Championship Munich Coffee",
    "roaster": "Five Elephant",
@@ -149,46 +19,6 @@
    "url": "https://fiveelephant.com/products/aeropress-championship-coffee",
    "category": "Handfilter",
    "price": 16.82,
-   "available": true
-  },
-  {
-   "id": "kaffeemacher/aeropress-stainless-steel-reusable-filter",
-   "name": "AeroPress Stainless Steel Reusable Filter",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/aeropress-stainless-steel-reusable-filter",
-   "category": "Handfilter",
-   "price": 16.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/burtukaana-ethiopia-natural",
-   "name": "BURTUKAANA, ETHIOPIA, NATURAL",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/burtukaana-ethiopia-natural",
-   "category": "Handfilter",
-   "price": 16.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/supernatural-ethiopia-natural",
-   "name": "SUPERNATURAL, ETHIOPIA, NATURAL",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/supernatural-ethiopia-natural",
-   "category": "Handfilter",
-   "price": 16.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/hario-v60-server-range-color",
-   "name": "Hario V60 Server - Range Color",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/hario-v60-server-range-color",
-   "category": "Handfilter",
-   "price": 16.9,
    "available": true
   },
   {
@@ -222,16 +52,6 @@
    "available": false
   },
   {
-   "id": "nomad-coffee/filtros-sibarist-orea-special-editions",
-   "name": "Filtros Sibarist x Orea Special Editions V2",
-   "roaster": "Nomad Coffee",
-   "roaster_slug": "nomad-coffee",
-   "url": "https://nomadcoffee.es/products/filtros-sibarist-orea-special-editions",
-   "category": "Handfilter",
-   "price": 18.0,
-   "available": true
-  },
-  {
    "id": "kaffeemacher/hario-v60-filter-glas",
    "name": "Hario V60 Filter 02 - Glas",
    "roaster": "Kaffeemacher",
@@ -249,26 +69,6 @@
    "url": "https://elbgold.com/products/hario-v60-dripper-01",
    "category": "Handfilter",
    "price": 18.9,
-   "available": true
-  },
-  {
-   "id": "man-versus-machine/samii-chelbesa-no8",
-   "name": "SAMII CHELBESA #8, ETHIOPIA, WASHED",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/samii-chelbesa-no8",
-   "category": "Handfilter",
-   "price": 18.9,
-   "available": true
-  },
-  {
-   "id": "cabana-roasters/aeropress-stainless-steel-reusable-filter-standard",
-   "name": "AeroPress® Stainless Steel Reusable Filter - Standard",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "url": "https://cabanaroasters.de/products/aeropress-stainless-steel-reusable-filter-standard",
-   "category": "Handfilter",
-   "price": 19.8,
    "available": true
   },
   {
@@ -292,6 +92,16 @@
    "available": false
   },
   {
+   "id": "gota-coffee/hario-v60-cup-mini",
+   "name": "Hario V60 Cup - Mini",
+   "roaster": "Gota Coffee",
+   "roaster_slug": "gota-coffee",
+   "url": "https://gota.coffee/products/hario-v60-cup-mini",
+   "category": "Handfilter",
+   "price": 19.9,
+   "available": true
+  },
+  {
    "id": "five-elephant/entry-for-german-aeropress-championship-2025",
    "name": "Entry for German AeroPress Championship Munich 2026",
    "roaster": "Five Elephant",
@@ -300,16 +110,6 @@
    "category": "Handfilter",
    "price": 21.0,
    "available": false
-  },
-  {
-   "id": "gota-coffee/hario-v60-dripper-ceramic-tray",
-   "name": "Hario V60 Dripper - Ceramic Tray",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/hario-v60-dripper-ceramic-tray",
-   "category": "Handfilter",
-   "price": 21.5,
-   "available": true
   },
   {
    "id": "bonanza-coffee/v60-ceramic-dripper-02",
@@ -382,6 +182,16 @@
    "available": true
   },
   {
+   "id": "kaffeemacher/timemore-u-french-press",
+   "name": "French Press Timemore U",
+   "roaster": "Kaffeemacher",
+   "roaster_slug": "kaffeemacher",
+   "url": "https://kaffeemacher.de/products/timemore-u-french-press",
+   "category": "Handfilter",
+   "price": 24.9,
+   "available": true
+  },
+  {
    "id": "cabana-roasters/hario-dripper-zebrang",
    "name": "HARIO | V60 Dripper ZEBRANG",
    "roaster": "Cabana Roasters",
@@ -412,16 +222,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/aeropress-gold-tone-reusable-filter",
-   "name": "AeroPress Gold Tone Reusable Filter",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-gold-tone-reusable-filter",
-   "category": "Handfilter",
-   "price": 24.9,
-   "available": true
-  },
-  {
    "id": "gota-coffee/aeropress-xl-stainless-steel-filter",
    "name": "AEROPRESS XL Stainless Steel FILTER",
    "roaster": "Gota Coffee",
@@ -429,6 +229,16 @@
    "url": "https://gota.coffee/products/aeropress-xl-stainless-steel-filter",
    "category": "Handfilter",
    "price": 24.9,
+   "available": true
+  },
+  {
+   "id": "nomad-coffee/timemore-french-press-slim-u",
+   "name": "Timemore French Press Slim U",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/timemore-french-press-slim-u",
+   "category": "Handfilter",
+   "price": 25.0,
    "available": true
   },
   {
@@ -442,16 +252,6 @@
    "available": false
   },
   {
-   "id": "man-versus-machine/orea-wave-o1-filters-small-155",
-   "name": "OREA WAVE O1 FILTERS (SMALL / 155)",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/orea-wave-o1-filters-small-155",
-   "category": "Handfilter",
-   "price": 25.5,
-   "available": true
-  },
-  {
    "id": "cabana-roasters/cafec-dripper-deep-27",
    "name": "CAFEC | Handfilter Flower Deep 27",
    "roaster": "Cabana Roasters",
@@ -459,16 +259,6 @@
    "url": "https://cabanaroasters.de/products/cafec-dripper-deep-27",
    "category": "Handfilter",
    "price": 25.9,
-   "available": true
-  },
-  {
-   "id": "cabana-roasters/hario-switch-dripper-base",
-   "name": "HARIO | Switch Base",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "url": "https://cabanaroasters.de/products/hario-switch-dripper-base",
-   "category": "Handfilter",
-   "price": 26.9,
    "available": true
   },
   {
@@ -522,16 +312,6 @@
    "available": true
   },
   {
-   "id": "19grams/hario-v60-glaskaraffe",
-   "name": "Hario V60 Glaskaraffe",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "url": "https://19grams.coffee/products/hario-v60-glaskaraffe",
-   "category": "Handfilter",
-   "price": 28.9,
-   "available": true
-  },
-  {
    "id": "fjord-coffee/aeropress-coffee-maker",
    "name": "AeroPress Coffee Maker",
    "roaster": "Fjord Coffee",
@@ -577,16 +357,6 @@
    "roaster": "Gota Coffee",
    "roaster_slug": "gota-coffee",
    "url": "https://gota.coffee/products/hario-v60-dripper-assist",
-   "category": "Handfilter",
-   "price": 29.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/aeropress-travel-filter-holder-black",
-   "name": "AeroPress Travel Filter Holder - Black",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-travel-filter-holder-black",
    "category": "Handfilter",
    "price": 29.9,
    "available": true
@@ -669,16 +439,6 @@
    "url": "https://hoppenworth-ploch.de/products/hario-switch-match-copy",
    "category": "Handfilter",
    "price": 32.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/hario-v60-decanter-drip-heatproof",
-   "name": "Hario V60 Decanter - Drip Heatproof",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/hario-v60-decanter-drip-heatproof",
-   "category": "Handfilter",
-   "price": 34.9,
    "available": true
   },
   {
@@ -782,16 +542,6 @@
    "available": false
   },
   {
-   "id": "man-versus-machine/daily-fix-seasonal-espresso",
-   "name": "DAILY FIX, BRAZIL, NATURAL, 1 KG",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/daily-fix-seasonal-espresso",
-   "category": "Handfilter",
-   "price": 39.5,
-   "available": true
-  },
-  {
    "id": "nomad-coffee/mugen-x-switch-dripper",
    "name": "MUGEN x SWITCH Dripper",
    "roaster": "Nomad Coffee",
@@ -799,6 +549,16 @@
    "url": "https://nomadcoffee.es/products/mugen-x-switch-dripper",
    "category": "Handfilter",
    "price": 39.5,
+   "available": true
+  },
+  {
+   "id": "elbgold/chemex-3-cup-holz",
+   "name": "CHEMEX 3 CUP (HOLZ)",
+   "roaster": "Elbgold",
+   "roaster_slug": "elbgold",
+   "url": "https://elbgold.com/products/chemex-3-cup-holz",
+   "category": "Handfilter",
+   "price": 39.9,
    "available": true
   },
   {
@@ -827,16 +587,6 @@
    "roaster": "Gota Coffee",
    "roaster_slug": "gota-coffee",
    "url": "https://gota.coffee/products/aeropress-travel-coffee-mug",
-   "category": "Handfilter",
-   "price": 39.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/aeropress-organizer",
-   "name": "Aeropress - Organizer",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-organizer",
    "category": "Handfilter",
    "price": 39.9,
    "available": true
@@ -947,6 +697,16 @@
    "roaster": "Cabana Roasters",
    "roaster_slug": "cabana-roasters",
    "url": "https://cabanaroasters.de/products/mugen-x-switch-dripper",
+   "category": "Handfilter",
+   "price": 44.9,
+   "available": true
+  },
+  {
+   "id": "elbgold/chemex-6-cup-holz",
+   "name": "CHEMEX 6 CUP (HOLZ)",
+   "roaster": "Elbgold",
+   "roaster_slug": "elbgold",
+   "url": "https://elbgold.com/products/chemex-6-cup-holz",
    "category": "Handfilter",
    "price": 44.9,
    "available": true
@@ -1069,16 +829,6 @@
    "url": "https://elbgold.com/products/aeropress-clear",
    "category": "Handfilter",
    "price": 49.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/buch-the-physics-of-filter-coffee-jonathan-gagne-en",
-   "name": "Book: The Physics of Filter Coffee – Jonathan Gagné",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/buch-the-physics-of-filter-coffee-jonathan-gagne-en",
-   "category": "Handfilter",
-   "price": 52.9,
    "available": true
   },
   {
@@ -1282,16 +1032,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/aeropress-stainless-steel-organizer",
-   "name": "AeroPress Stainless Steel Organizer",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-stainless-steel-organizer",
-   "category": "Handfilter",
-   "price": 110.0,
-   "available": true
-  },
-  {
    "id": "gota-coffee/aeropress-go-plus-complete-travel-coffee-sytem",
    "name": "AEROPRESS GO PLUS - Complete Travel Coffee Sytem",
    "roaster": "Gota Coffee",
@@ -1299,16 +1039,6 @@
    "url": "https://gota.coffee/products/aeropress-go-plus-complete-travel-coffee-sytem",
    "category": "Handfilter",
    "price": 120.0,
-   "available": true
-  },
-  {
-   "id": "coffee-pirates/mindful-design-dripper-v60-ceraffe",
-   "name": "Mindful Design Dripper V60 + Carafe",
-   "roaster": "Coffee Pirates",
-   "roaster_slug": "coffee-pirates",
-   "url": "https://coffeepirates.at/products/mindful-design-dripper-v60-ceraffe",
-   "category": "Handfilter",
-   "price": 139.9,
    "available": true
   },
   {
@@ -1342,13 +1072,13 @@
    "available": false
   },
   {
-   "id": "man-versus-machine/mokkamaster",
-   "name": "MOCCAMASTER",
-   "roaster": "Man versus Machine",
-   "roaster_slug": "man-versus-machine",
-   "url": "https://mvsm.coffee/products/mokkamaster",
+   "id": "gota-coffee/aeropress-manual-grinder",
+   "name": "AeroPress Manual Grinder",
+   "roaster": "Gota Coffee",
+   "roaster_slug": "gota-coffee",
+   "url": "https://gota.coffee/products/aeropress-manual-grinder",
    "category": "Handfilter",
-   "price": 269.0,
+   "price": 210.0,
    "available": true
   },
   {
@@ -1372,46 +1102,6 @@
    "available": true
   },
   {
-   "id": "kaffeemacher/timemore-mini-kaffeewaage",
-   "name": "Timemore Black Mirror Mini Waage",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/timemore-mini-kaffeewaage",
-   "category": "Mühlen",
-   "price": 55.0,
-   "available": true
-  },
-  {
-   "id": "five-elephant/timemore-scale-black-mirror-basic",
-   "name": "TIMEMORE - SCALE BLACK MIRROR PLUS 2",
-   "roaster": "Five Elephant",
-   "roaster_slug": "five-elephant",
-   "url": "https://fiveelephant.com/products/timemore-scale-black-mirror-basic",
-   "category": "Mühlen",
-   "price": 57.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/comandante-xxl-crank-natural-oak-wood",
-   "name": "Comandante XXL CRANK - Natural Oak Wood",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/comandante-xxl-crank-natural-oak-wood",
-   "category": "Mühlen",
-   "price": 59.99,
-   "available": true
-  },
-  {
-   "id": "five-elephant/timemore-scale-black-mirror-mini",
-   "name": "TIMEMORE - SCALE BLACK MIRROR MINI",
-   "roaster": "Five Elephant",
-   "roaster_slug": "five-elephant",
-   "url": "https://fiveelephant.com/products/timemore-scale-black-mirror-mini",
-   "category": "Mühlen",
-   "price": 60.9,
-   "available": true
-  },
-  {
    "id": "cabana-roasters/timemore-nuttii-panacle-goose-series-coffee-grinder",
    "name": "TIMEMORE x Nuttii Panacle Goose Series Coffee Grinder",
    "roaster": "Cabana Roasters",
@@ -1429,16 +1119,6 @@
    "url": "https://gota.coffee/products/hario-grinder-smart-g",
    "category": "Mühlen",
    "price": 66.9,
-   "available": true
-  },
-  {
-   "id": "the-barn/hario-mini-black-pro",
-   "name": "HARIO MINI BLACK PRO",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/hario-mini-black-pro",
-   "category": "Mühlen",
-   "price": 67.5,
    "available": true
   },
   {
@@ -1460,16 +1140,6 @@
    "category": "Mühlen",
    "price": 74.9,
    "available": true
-  },
-  {
-   "id": "19grams/varia-vs3-hypernova-titanium-coated-supernova-burr",
-   "name": "Varia VS3 - Hypernova Titanium Coated Supernova Burr",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "url": "https://19grams.coffee/products/varia-vs3-hypernova-titanium-coated-supernova-burr",
-   "category": "Mühlen",
-   "price": 75.9,
-   "available": false
   },
   {
    "id": "kaffeemacher/timemore-c5-esp-pro",
@@ -1502,16 +1172,6 @@
    "available": true
   },
   {
-   "id": "cabana-roasters/hario-mini-mill-slim-plus",
-   "name": "TIMEMORE | C3S PRO White",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "url": "https://cabanaroasters.de/products/hario-mini-mill-slim-plus",
-   "category": "Mühlen",
-   "price": 119.0,
-   "available": true
-  },
-  {
    "id": "gota-coffee/comandante-travel-bag-xl-forest",
    "name": "Comandante Travel Bag XL - FOREST",
    "roaster": "Gota Coffee",
@@ -1539,16 +1199,6 @@
    "url": "https://kaffeemacher.de/products/timemore-slim-3-handmuhle",
    "category": "Mühlen",
    "price": 129.9,
-   "available": true
-  },
-  {
-   "id": "kaffeemacher/timemore-fish-pro-x",
-   "name": "Timemore Fish Pro X Wasserkocher - 900 ml",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/timemore-fish-pro-x",
-   "category": "Mühlen",
-   "price": 144.9,
    "available": true
   },
   {
@@ -1619,16 +1269,6 @@
    "url": "https://fiveelephant.com/products/kopie-von-comandante-c40-mk4",
    "category": "Mühlen",
    "price": 208.02,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/aeropress-manual-grinder",
-   "name": "AeroPress Manual Grinder",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/aeropress-manual-grinder",
-   "category": "Mühlen",
-   "price": 210.0,
    "available": true
   },
   {
@@ -1792,16 +1432,6 @@
    "available": true
   },
   {
-   "id": "five-elephant/fellow-aiden-brewer",
-   "name": "FELLOW Aiden Brewer",
-   "roaster": "Five Elephant",
-   "roaster_slug": "five-elephant",
-   "url": "https://fiveelephant.com/products/fellow-aiden-brewer",
-   "category": "Mühlen",
-   "price": 348.74,
-   "available": true
-  },
-  {
    "id": "kaffeemacher/kinu-m47-classic",
    "name": "Kinu M47 Classic Handmühle",
    "roaster": "Kaffeemacher",
@@ -1862,6 +1492,16 @@
    "available": true
   },
   {
+   "id": "nomad-coffee/sage-touch-impress",
+   "name": "Cafetera Sage the Barista Touch™ Impress con molinillo integrado.",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/sage-touch-impress",
+   "category": "Mühlen",
+   "price": 1299.9,
+   "available": true
+  },
+  {
    "id": "five-elephant/sage-bambino",
    "name": "Sage Bambino",
    "roaster": "Five Elephant",
@@ -1872,6 +1512,16 @@
    "available": true
   },
   {
+   "id": "nomad-coffee/cafetera-sage-bambino-plus",
+   "name": "Cafetera Sage Bambino Plus",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/cafetera-sage-bambino-plus",
+   "category": "Siebträger",
+   "price": 529.0,
+   "available": true
+  },
+  {
    "id": "five-elephant/sage-barista-express-impress",
    "name": "Sage Barista Express Impress",
    "roaster": "Five Elephant",
@@ -1879,6 +1529,56 @@
    "url": "https://fiveelephant.com/products/sage-barista-express-impress",
    "category": "Siebträger",
    "price": 611.97,
+   "available": true
+  },
+  {
+   "id": "nomad-coffee/sage-barista-express-impress",
+   "name": "Cafetera Sage Barista Express Impress con molinillo integrado",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/sage-barista-express-impress",
+   "category": "Siebträger",
+   "price": 829.9,
+   "available": true
+  },
+  {
+   "id": "nomad-coffee/sage-barista-pro-1",
+   "name": "Cafetera Sage Barista Pro",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/sage-barista-pro-1",
+   "category": "Siebträger",
+   "price": 829.9,
+   "available": true
+  },
+  {
+   "id": "the-barn/sage-barista-neo",
+   "name": "SAGE BARISTA EXPRESS NEO",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/sage-barista-neo",
+   "category": "Siebträger",
+   "price": 879.0,
+   "available": true
+  },
+  {
+   "id": "the-barn/sage-barista-touch-impress-with-cold-extraction",
+   "name": "SAGE BARISTA TOUCH IMPRESS – WITH COLD EXTRACTION",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/sage-barista-touch-impress-with-cold-extraction",
+   "category": "Siebträger",
+   "price": 979.0,
+   "available": true
+  },
+  {
+   "id": "the-barn/sage-oracle-dual-boiler",
+   "name": "SAGE ORACLE DUAL BOILER",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/sage-oracle-dual-boiler",
+   "category": "Siebträger",
+   "price": 2090.0,
    "available": true
   },
   {
@@ -1922,23 +1622,13 @@
    "available": true
   },
   {
-   "id": "gota-coffee/acaia-pearl-heat-pad-black",
-   "name": "ACAIA PEARL HEAT PAD BLACK",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-pearl-heat-pad-black",
+   "id": "kaffeemacher/timemore-black-mirror-dot",
+   "name": "Timemore Black Mirror Dot - Bluetooth Kaffeewaage",
+   "roaster": "Kaffeemacher",
+   "roaster_slug": "kaffeemacher",
+   "url": "https://kaffeemacher.de/products/timemore-black-mirror-dot",
    "category": "Waagen",
-   "price": 34.9,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/acaia-pearl-s-lock",
-   "name": "ACAIA PEARL S LOCK",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-pearl-s-lock",
-   "category": "Waagen",
-   "price": 34.9,
+   "price": 37.9,
    "available": true
   },
   {
@@ -1952,26 +1642,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/brewista-x-series-glass-server-400ml-clear",
-   "name": "Brewista X-Series Glass Server 400ml - Clear",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-x-series-glass-server-400ml-clear",
-   "category": "Waagen",
-   "price": 49.0,
-   "available": true
-  },
-  {
-   "id": "kaffeemacher/subminimal-subscale",
-   "name": "Subminimal Subscale: Digitaler Kaffee-Dosierbecher",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/subminimal-subscale",
-   "category": "Waagen",
-   "price": 49.9,
-   "available": true
-  },
-  {
    "id": "coffee-pirates/rhino-bench-scale",
    "name": "Rhino Bench Scale",
    "roaster": "Coffee Pirates",
@@ -1982,14 +1652,14 @@
    "available": true
   },
   {
-   "id": "gota-coffee/acaia-lunar-weighing-plate",
-   "name": "ACAIA LUNAR WEIGHING PLATE",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-lunar-weighing-plate",
+   "id": "kaffeemacher/timemore-mini-kaffeewaage",
+   "name": "Timemore Black Mirror Mini Waage",
+   "roaster": "Kaffeemacher",
+   "roaster_slug": "kaffeemacher",
+   "url": "https://kaffeemacher.de/products/timemore-mini-kaffeewaage",
    "category": "Waagen",
-   "price": 49.9,
-   "available": false
+   "price": 55.0,
+   "available": true
   },
   {
    "id": "gota-coffee/rhino-coffee-gear-dosing-scale",
@@ -2032,13 +1702,23 @@
    "available": false
   },
   {
-   "id": "gota-coffee/brewista-x-series-glass-server-clear-700ml",
-   "name": "Brewista X Series Glass Server - clear 700ml",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-x-series-glass-server-clear-700ml",
+   "id": "five-elephant/timemore-scale-black-mirror-basic",
+   "name": "TIMEMORE - SCALE BLACK MIRROR PLUS 2",
+   "roaster": "Five Elephant",
+   "roaster_slug": "five-elephant",
+   "url": "https://fiveelephant.com/products/timemore-scale-black-mirror-basic",
    "category": "Waagen",
-   "price": 59.0,
+   "price": 57.9,
+   "available": true
+  },
+  {
+   "id": "five-elephant/timemore-scale-black-mirror-mini",
+   "name": "TIMEMORE - SCALE BLACK MIRROR MINI",
+   "roaster": "Five Elephant",
+   "roaster_slug": "five-elephant",
+   "url": "https://fiveelephant.com/products/timemore-scale-black-mirror-mini",
+   "category": "Waagen",
+   "price": 60.9,
    "available": true
   },
   {
@@ -2049,16 +1729,6 @@
    "url": "https://thebarn.de/products/hario-polaris-scale",
    "category": "Waagen",
    "price": 68.0,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/brewista-irvine-nasty-jug-400ml",
-   "name": "Brewista Irvine Nasty Jug 400ml",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-irvine-nasty-jug-400ml",
-   "category": "Waagen",
-   "price": 89.9,
    "available": true
   },
   {
@@ -2092,16 +1762,6 @@
    "available": true
   },
   {
-   "id": "kaffeemacher/bookoo-themis-ultra",
-   "name": "BOOKOO Themis Ultra - Bluetooth Kaffeewaage",
-   "roaster": "Kaffeemacher",
-   "roaster_slug": "kaffeemacher",
-   "url": "https://kaffeemacher.de/products/bookoo-themis-ultra",
-   "category": "Waagen",
-   "price": 99.0,
-   "available": true
-  },
-  {
    "id": "gota-coffee/hario-scale-barista-glass",
    "name": "Hario Scale - Barista Glass",
    "roaster": "Gota Coffee",
@@ -2132,26 +1792,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/brewista-irvine-nasty-jug-600ml",
-   "name": "Brewista Irvine Nasty Jug 600ml",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-irvine-nasty-jug-600ml",
-   "category": "Waagen",
-   "price": 149.0,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/acaia-pearl",
-   "name": "ACAIA PEARL",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-pearl",
-   "category": "Waagen",
-   "price": 189.0,
-   "available": true
-  },
-  {
    "id": "nomad-coffee/acaia-balanza-pearl",
    "name": "Acaia Balanza Pearl",
    "roaster": "Nomad Coffee",
@@ -2159,36 +1799,6 @@
    "url": "https://nomadcoffee.es/products/acaia-balanza-pearl",
    "category": "Waagen",
    "price": 196.0,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/brewista-artisan-gooseneck-kettle-candy-edition-purple",
-   "name": "Brewista Artisan Goosneck Kettle Candy Edition Purple",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-artisan-gooseneck-kettle-candy-edition-purple",
-   "category": "Waagen",
-   "price": 199.0,
-   "available": true
-  },
-  {
-   "id": "gota-coffee/brewista-artisan-goosneck-kettle-candy-edition-green",
-   "name": "Brewista Artisan Goosneck Kettle Candy Edition Green",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista-artisan-goosneck-kettle-candy-edition-green",
-   "category": "Waagen",
-   "price": 199.0,
-   "available": false
-  },
-  {
-   "id": "gota-coffee/brewista",
-   "name": "BREWISTA",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/brewista",
-   "category": "Waagen",
-   "price": 199.0,
    "available": true
   },
   {
@@ -2212,16 +1822,6 @@
    "available": true
   },
   {
-   "id": "gota-coffee/acaia-pearl-s",
-   "name": "ACAIA PEARL S",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-pearl-s",
-   "category": "Waagen",
-   "price": 226.0,
-   "available": true
-  },
-  {
    "id": "the-barn/acaia-lunar-scale",
    "name": "ACAIA LUNAR SCALE",
    "roaster": "The Barn",
@@ -2230,16 +1830,6 @@
    "category": "Waagen",
    "price": 252.0,
    "available": false
-  },
-  {
-   "id": "gota-coffee/acaia-lunar",
-   "name": "ACAIA LUNAR",
-   "roaster": "Gota Coffee",
-   "roaster_slug": "gota-coffee",
-   "url": "https://gota.coffee/products/acaia-lunar",
-   "category": "Waagen",
-   "price": 279.9,
-   "available": true
   },
   {
    "id": "nomad-coffee/acaia-balanza-lunar-para-espresso-negro",
@@ -2282,6 +1872,16 @@
    "available": false
   },
   {
+   "id": "kaffeemacher/timemore-fish-pro-x",
+   "name": "Timemore Fish Pro X Wasserkocher - 900 ml",
+   "roaster": "Kaffeemacher",
+   "roaster_slug": "kaffeemacher",
+   "url": "https://kaffeemacher.de/products/timemore-fish-pro-x",
+   "category": "Wasserkocher",
+   "price": 144.9,
+   "available": true
+  },
+  {
    "id": "fjord-coffee/fellow-stagg-electric-kettle",
    "name": "Fellow - Stagg EKG Electric Kettle",
    "roaster": "Fjord Coffee",
@@ -2320,6 +1920,26 @@
    "category": "Wasserkocher",
    "price": 198.0,
    "available": true
+  },
+  {
+   "id": "gota-coffee/brewista-artisan-gooseneck-kettle-candy-edition-purple",
+   "name": "Brewista Artisan Goosneck Kettle Candy Edition Purple",
+   "roaster": "Gota Coffee",
+   "roaster_slug": "gota-coffee",
+   "url": "https://gota.coffee/products/brewista-artisan-gooseneck-kettle-candy-edition-purple",
+   "category": "Wasserkocher",
+   "price": 199.0,
+   "available": true
+  },
+  {
+   "id": "gota-coffee/brewista-artisan-goosneck-kettle-candy-edition-green",
+   "name": "Brewista Artisan Goosneck Kettle Candy Edition Green",
+   "roaster": "Gota Coffee",
+   "roaster_slug": "gota-coffee",
+   "url": "https://gota.coffee/products/brewista-artisan-goosneck-kettle-candy-edition-green",
+   "category": "Wasserkocher",
+   "price": 199.0,
+   "available": false
   },
   {
    "id": "nomad-coffee/copia-hervidor-electrico-fellow-stagg-ekg-kettle-pro",
