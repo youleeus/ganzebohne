@@ -73,7 +73,16 @@ EXCLUDE = [
     "dripbag", "merch", "shirt", "tote", "kurs", "course", "workshop", "tasting box", "probier",
     "sample", "set", "box", "bundle", "kalender", "calendar", "instant", "cold brew can", "tee ",
     "tea", "chocolate", "schokolade", "waage", "scale", "kettle", "wasserkocher", "dripper",
+    "siebträger", "portafilter", "sieb", "tds", "meter", "pitcher", "brush", "bürste", "paper",
+    "papier", "kombucha", "löffel", "spoon", "water", "wasser", "cleaner", "reiniger", "kanne",
+    "bereiter", "brewer", "tamper", "v60", "kalita", "chemex", "aeropress", "gear", "glas", "glass",
+    "cup", "cups", "tassen", "lanze", "server", "carafe", "karaffe", "buch", "book", "sirup", "syrup",
+    "milch", "milk", "maschine", "machine", "mill", "handmühle", "hario", "fellow", "comandante",
+    "timemore", "goat story", "rhino", "acaia", "gutscheinkarte", "poster", "cap", "hoodie", "socken",
+    "adventskalender", "rohkaffee", "green coffee", "cold brew", "tonic", "canister", "kanister",
+    "dampflanze", "leveler", "minerals", "geschenk", "techniques", "advent", "cupping", "grips", "decanter", "thermometer", "jug", "kännchen",
 ]
+EQUIPMENT_TYPES = ["zubehör", "zubehor", "equipment", "accessor", "merch", "brew gear", "gear", "hardware"]
 COFFEE_HINTS = ["kaffee", "coffee", "espresso", "filter", "bohne", "beans", "omni"]
 
 
@@ -81,16 +90,17 @@ def find(text, table):
     return [label for label, keys in table.items() if any(k in text for k in keys)]
 
 
-def grams_of(variant):
+def grams_of(variant, product_title=""):
+    # Gewicht aus dem Variantennamen hat Vorrang; das Feld "grams" ist oft das Versandgewicht.
+    for text in (variant.get("title") or "", product_title):
+        m = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", text.lower())
+        if m:
+            val = float(m.group(1).replace(",", "."))
+            g = int(val * 1000) if m.group(2) == "kg" else int(val)
+            if 50 <= g <= 5000:
+                return g
     g = variant.get("grams") or 0
-    if 80 <= g <= 1100:
-        return g
-    title = (variant.get("title") or "").lower().replace(",", ".")
-    m = re.search(r"(\d+(?:\.\d+)?)\s*(kg|g)\b", title)
-    if not m:
-        return 0
-    val = float(m.group(1))
-    return int(val * 1000) if m.group(2) == "kg" else int(val)
+    return g if 80 <= g <= 1100 else 0
 
 
 def get_json(url):
@@ -126,11 +136,18 @@ def parse_product(p, roaster):
     full = (head + " " + body.lower()[:3000] + " ")
     if any(re.search(r"\b" + re.escape(x.strip()) + r"\b", head) for x in EXCLUDE):
         return None
-    if not any(h in full for h in COFFEE_HINTS):
+    ptype = (p.get("product_type") or "").lower()
+    if any(e in ptype for e in EQUIPMENT_TYPES):
+        return None
+    if re.match(r"^\d+\.\s", title):  # Einzeltürchen aus Adventskalendern
+        return None
+    origins_head = find(" " + head + " ", ORIGINS)
+    coffee_head = any(h in head for h in COFFEE_HINTS) or "blend" in head
+    if not origins_head and not (coffee_head and find(full, ORIGINS)):
         return None
     variants = []
     for v in p.get("variants", []):
-        g = grams_of(v)
+        g = grams_of(v, title)
         try:
             price = float(v.get("price"))
         except (TypeError, ValueError):
@@ -143,7 +160,7 @@ def parse_product(p, roaster):
     avail = [v for v in variants if v["available"]] or variants
     best = min(avail, key=lambda v: v["grams"])
     ppk = round(best["price"] / best["grams"] * 1000, 2)
-    if not (8 <= ppk <= 3000):
+    if not (15 <= ppk <= 1200):
         return None
     origins = find(" " + head + " ", ORIGINS) or find(full, ORIGINS)
     use = []
