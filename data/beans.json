@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "beans": [
   {
    "id": "19grams/120-hz-espresso",
@@ -10039,8 +10039,8 @@
     "Espresso"
    ],
    "grams": 250,
-   "price": 14.8,
-   "price_per_kg": 59.2,
+   "price": 15.8,
+   "price_per_kg": 63.2,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -12152,6 +12152,31 @@
    "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "the-barn/volcan-azul-gesha",
+   "name": "WINTER  GESHA",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "roaster_country": "DE",
+   "url": "https://thebarn.de/products/volcan-azul-gesha",
+   "origin": "Costa Rica",
+   "origins": [
+    "Costa Rica"
+   ],
+   "process": "Anaerob",
+   "varieties": [
+    "Geisha"
+   ],
+   "use": [
+    "Filter"
+   ],
+   "grams": 200,
+   "price": 37.4,
+   "price_per_kg": 187.0,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-30"
   },
   {
    "id": "the-barn/winter-lollipop",

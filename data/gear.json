@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "gear": [
   {
    "id": "the-barn/hario-v60-candy-edition",
@@ -1342,6 +1342,16 @@
    "available": true
   },
   {
+   "id": "nomad-coffee/molino-manual-comandante",
+   "name": "Molino manual Comandante - C40 MK4 Nitro Blade",
+   "roaster": "Nomad Coffee",
+   "roaster_slug": "nomad-coffee",
+   "url": "https://nomadcoffee.es/products/molino-manual-comandante",
+   "category": "Mühlen",
+   "price": 269.99,
+   "available": true
+  },
+  {
    "id": "cabana-roasters/comandante®-handmuhle-black",
    "name": "Comandante® | Handmühle | Black",
    "roaster": "Cabana Roasters",
@@ -1789,6 +1799,16 @@
    "url": "https://19grams.coffee/products/varia-aku-digital-scale",
    "category": "Waagen",
    "price": 129.0,
+   "available": true
+  },
+  {
+   "id": "the-barn/sage-precision-scale-duo",
+   "name": "SAGE PRECISION SCALE DUO",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/sage-precision-scale-duo",
+   "category": "Waagen",
+   "price": 169.0,
    "available": true
   },
   {
