@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "gear": [
   {
    "id": "the-barn/hario-v60-candy-edition",
@@ -29,16 +29,6 @@
    "url": "https://gota.coffee/products/hario-v60-dripper-mugen-one-pour",
    "category": "Handfilter",
    "price": 16.9,
-   "available": true
-  },
-  {
-   "id": "the-barn/hario-v60-ceramic-dripper",
-   "name": "HARIO V60 CERAMIC DRIP",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/hario-v60-ceramic-dripper",
-   "category": "Handfilter",
-   "price": 16.92,
    "available": true
   },
   {
@@ -92,6 +82,16 @@
    "available": false
   },
   {
+   "id": "the-barn/hario-v60-ceramic-dripper",
+   "name": "HARIO V60 CERAMIC DRIP",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/hario-v60-ceramic-dripper",
+   "category": "Handfilter",
+   "price": 19.9,
+   "available": true
+  },
+  {
    "id": "gota-coffee/hario-v60-cup-mini",
    "name": "Hario V60 Cup - Mini",
    "roaster": "Gota Coffee",
@@ -142,16 +142,6 @@
    "available": false
   },
   {
-   "id": "the-barn/hario-v60-neo",
-   "name": "HARIO V60 NEO",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/hario-v60-neo",
-   "category": "Handfilter",
-   "price": 22.05,
-   "available": true
-  },
-  {
    "id": "nomad-coffee/hario-v60-ceramic-white",
    "name": "Hario - V60 Ceramic White",
    "roaster": "Nomad Coffee",
@@ -169,6 +159,16 @@
    "url": "https://cabanaroasters.de/products/hario-handfilter-v60-coffee-dripper",
    "category": "Handfilter",
    "price": 23.9,
+   "available": true
+  },
+  {
+   "id": "the-barn/hario-v60-neo",
+   "name": "HARIO V60 NEO",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/hario-v60-neo",
+   "category": "Handfilter",
+   "price": 24.5,
    "available": true
   },
   {
@@ -269,16 +269,6 @@
    "url": "https://hoppenworth-ploch.de/products/hario-switch-match",
    "category": "Handfilter",
    "price": 26.9,
-   "available": true
-  },
-  {
-   "id": "the-barn/origami-dripper",
-   "name": "ORIGAMI DRIPPER",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/origami-dripper",
-   "category": "Handfilter",
-   "price": 27.63,
    "available": true
   },
   {
@@ -409,6 +399,16 @@
    "url": "https://fiveelephant.com/products/aeropress-coffee-maker",
    "category": "Handfilter",
    "price": 31.93,
+   "available": true
+  },
+  {
+   "id": "the-barn/origami-dripper",
+   "name": "ORIGAMI DRIPPER",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/origami-dripper",
+   "category": "Handfilter",
+   "price": 32.5,
    "available": true
   },
   {
@@ -659,7 +659,7 @@
    "url": "https://cabanaroasters.de/products/kalita-mino-yaki-dripper",
    "category": "Handfilter",
    "price": 42.9,
-   "available": false
+   "available": true
   },
   {
    "id": "man-versus-machine/aeropress-coffee-maker",
@@ -699,7 +699,7 @@
    "url": "https://cabanaroasters.de/products/mugen-x-switch-dripper",
    "category": "Handfilter",
    "price": 44.9,
-   "available": true
+   "available": false
   },
   {
    "id": "elbgold/chemex-6-cup-holz",
@@ -743,7 +743,7 @@
   },
   {
    "id": "cabana-roasters/hario-v60-immersion-coffee-dripper-switch",
-   "name": "HARIO | V60 Immersion Coffee Dripper Switch 02",
+   "name": "HARIO | V60 Immersion Coffee Dripper Switch",
    "roaster": "Cabana Roasters",
    "roaster_slug": "cabana-roasters",
    "url": "https://cabanaroasters.de/products/hario-v60-immersion-coffee-dripper-switch",
@@ -789,16 +789,6 @@
    "url": "https://fiveelephant.com/products/kalita-185-wave-dripper",
    "category": "Handfilter",
    "price": 47.23,
-   "available": true
-  },
-  {
-   "id": "the-barn/espro-p5-french-press",
-   "name": "ESPRO FRENCH PRESS",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/espro-p5-french-press",
-   "category": "Handfilter",
-   "price": 47.6,
    "available": true
   },
   {
@@ -899,6 +889,16 @@
    "url": "https://coffeepirates.at/products/aeropress",
    "category": "Handfilter",
    "price": 58.9,
+   "available": true
+  },
+  {
+   "id": "the-barn/espro-p5-french-press",
+   "name": "ESPRO FRENCH PRESS",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/espro-p5-french-press",
+   "category": "Handfilter",
+   "price": 59.5,
    "available": true
   },
   {
@@ -1222,26 +1222,6 @@
    "available": true
   },
   {
-   "id": "the-barn/comandante-mk4-grinder",
-   "name": "COMANDANTE MK4 GRINDER",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/comandante-mk4-grinder",
-   "category": "Mühlen",
-   "price": 170.0,
-   "available": false
-  },
-  {
-   "id": "the-barn/comandante-x25-grinder",
-   "name": "COMANDANTE X25 TRAILMASTER",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/comandante-x25-grinder",
-   "category": "Mühlen",
-   "price": 193.5,
-   "available": true
-  },
-  {
    "id": "fjord-coffee/fellow-ode-electric-grinder-gen-1",
    "name": "Fellow - Ode Electric Grinder Gen.1",
    "roaster": "Fjord Coffee",
@@ -1252,14 +1232,14 @@
    "available": false
   },
   {
-   "id": "the-barn/comandante-c40-lab-series",
-   "name": "COMANDANTE C40 LAB SERIES",
+   "id": "the-barn/comandante-mk4-grinder",
+   "name": "COMANDANTE MK4 GRINDER",
    "roaster": "The Barn",
    "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/comandante-c40-lab-series",
+   "url": "https://thebarn.de/products/comandante-mk4-grinder",
    "category": "Mühlen",
-   "price": 204.0,
-   "available": false
+   "price": 200.0,
+   "available": true
   },
   {
    "id": "five-elephant/kopie-von-comandante-c40-mk4",
@@ -1269,6 +1249,16 @@
    "url": "https://fiveelephant.com/products/kopie-von-comandante-c40-mk4",
    "category": "Mühlen",
    "price": 208.02,
+   "available": true
+  },
+  {
+   "id": "the-barn/comandante-x25-grinder",
+   "name": "COMANDANTE X25 TRAILMASTER",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/comandante-x25-grinder",
+   "category": "Mühlen",
+   "price": 215.0,
    "available": true
   },
   {
@@ -1312,13 +1302,13 @@
    "available": true
   },
   {
-   "id": "the-barn/baratza-encore-esp-pro",
-   "name": "BARATZA ENCORE ESP PRO",
+   "id": "the-barn/comandante-c40-lab-series",
+   "name": "COMANDANTE C40 LAB SERIES",
    "roaster": "The Barn",
    "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/baratza-encore-esp-pro",
+   "url": "https://thebarn.de/products/comandante-c40-lab-series",
    "category": "Mühlen",
-   "price": 238.5,
+   "price": 240.0,
    "available": true
   },
   {
@@ -1339,6 +1329,16 @@
    "url": "https://hoppenworth-ploch.de/products/kaffeemuehle-comandante-c40-nitro-blade",
    "category": "Mühlen",
    "price": 259.0,
+   "available": true
+  },
+  {
+   "id": "the-barn/baratza-encore-esp-pro",
+   "name": "BARATZA ENCORE ESP PRO",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/baratza-encore-esp-pro",
+   "category": "Mühlen",
+   "price": 265.0,
    "available": true
   },
   {
@@ -1578,17 +1578,7 @@
    "roaster_slug": "the-barn",
    "url": "https://thebarn.de/products/sage-barista-touch-impress-with-cold-extraction",
    "category": "Siebträger",
-   "price": 979.0,
-   "available": true
-  },
-  {
-   "id": "the-barn/sage-oracle-dual-boiler",
-   "name": "SAGE ORACLE DUAL BOILER",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/sage-oracle-dual-boiler",
-   "category": "Siebträger",
-   "price": 2090.0,
+   "price": 1099.0,
    "available": true
   },
   {
@@ -1599,6 +1589,16 @@
    "url": "https://fiveelephant.com/products/oracle-dual-boiler",
    "category": "Siebträger",
    "price": 2141.1,
+   "available": true
+  },
+  {
+   "id": "the-barn/sage-oracle-dual-boiler",
+   "name": "SAGE ORACLE DUAL BOILER",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/sage-oracle-dual-boiler",
+   "category": "Siebträger",
+   "price": 2799.0,
    "available": true
   },
   {
@@ -1642,16 +1642,6 @@
    "available": true
   },
   {
-   "id": "the-barn/hario-scale",
-   "name": "HARIO SCALE",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "url": "https://thebarn.de/products/hario-scale",
-   "category": "Waagen",
-   "price": 44.2,
-   "available": true
-  },
-  {
    "id": "coffee-pirates/rhino-bench-scale",
    "name": "Rhino Bench Scale",
    "roaster": "Coffee Pirates",
@@ -1659,6 +1649,16 @@
    "url": "https://coffeepirates.at/products/rhino-bench-scale",
    "category": "Waagen",
    "price": 49.9,
+   "available": true
+  },
+  {
+   "id": "the-barn/hario-scale",
+   "name": "HARIO SCALE",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "url": "https://thebarn.de/products/hario-scale",
+   "category": "Waagen",
+   "price": 52.0,
    "available": true
   },
   {
@@ -1738,7 +1738,7 @@
    "roaster_slug": "the-barn",
    "url": "https://thebarn.de/products/hario-polaris-scale",
    "category": "Waagen",
-   "price": 68.0,
+   "price": 80.0,
    "available": true
   },
   {
@@ -1809,7 +1809,7 @@
    "url": "https://thebarn.de/products/sage-precision-scale-duo",
    "category": "Waagen",
    "price": 169.0,
-   "available": true
+   "available": false
   },
   {
    "id": "nomad-coffee/acaia-balanza-pearl",
@@ -1838,7 +1838,7 @@
    "roaster_slug": "the-barn",
    "url": "https://thebarn.de/products/acaia-pearl-s",
    "category": "Waagen",
-   "price": 212.5,
+   "price": 250.0,
    "available": true
   },
   {
@@ -1848,7 +1848,7 @@
    "roaster_slug": "the-barn",
    "url": "https://thebarn.de/products/acaia-lunar-scale",
    "category": "Waagen",
-   "price": 252.0,
+   "price": 280.0,
    "available": false
   },
   {

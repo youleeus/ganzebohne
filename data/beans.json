@@ -1,30 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "beans": [
-  {
-   "id": "19grams/120-hz-espresso",
-   "name": "120 Hz Espresso",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/120-hz-espresso",
-   "origin": "Blend",
-   "origins": [
-    "Äthiopien",
-    "Brasilien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 15.95,
-   "price_per_kg": 63.8,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
   {
    "id": "19grams/4-llamas-geisha-bolivien-filter",
    "name": "4 Llamas Geisha - Bolivien Filter",
@@ -1040,52 +1016,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "19grams/decaf-kolumbien-filter",
-   "name": "Decaf  - entkoffeinierter Kolumbien Filter",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/decaf-kolumbien-filter",
-   "origin": "Kolumbien",
-   "origins": [
-    "Kolumbien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 13.9,
-   "price_per_kg": 55.6,
-   "available": true,
-   "decaf": true,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "19grams/entkoffeinierter-kolumbien-espresso",
-   "name": "Decaf - entkoffeinierter Kolumbien Espresso",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/entkoffeinierter-kolumbien-espresso",
-   "origin": "Kolumbien",
-   "origins": [
-    "Kolumbien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 13.9,
-   "price_per_kg": 55.6,
-   "available": true,
-   "decaf": true,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "19grams/dimtu-tero-farm-washed-athiopien",
    "name": "Dimtu Tero Farm Washed - Classic Roast",
    "roaster": "19grams",
@@ -1980,7 +1910,7 @@
    "grams": 250,
    "price": 17.9,
    "price_per_kg": 71.6,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -2003,7 +1933,7 @@
    "grams": 250,
    "price": 17.9,
    "price_per_kg": 71.6,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -2924,29 +2854,6 @@
    "price": 18.9,
    "price_per_kg": 75.6,
    "available": false,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "19grams/italo-disco-classic-espresso",
-   "name": "Italo Disco - Espresso für Vollautomaten",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/italo-disco-classic-espresso",
-   "origin": "Brasilien",
-   "origins": [
-    "Brasilien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 10.9,
-   "price_per_kg": 43.6,
-   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -4147,29 +4054,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "19grams/planes-honduras-espresso",
-   "name": "Los Planes - Honduras Espresso",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/planes-honduras-espresso",
-   "origin": "Honduras",
-   "origins": [
-    "Honduras"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 17.9,
-   "price_per_kg": 71.6,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "19grams/planes-honduras-filter",
    "name": "Los Planes - Honduras Filter",
    "roaster": "19grams",
@@ -4188,7 +4072,7 @@
    "grams": 250,
    "price": 17.9,
    "price_per_kg": 71.6,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -4261,7 +4145,7 @@
    "grams": 250,
    "price": 18.9,
    "price_per_kg": 75.6,
-   "available": false,
+   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -4284,7 +4168,7 @@
    "grams": 250,
    "price": 18.9,
    "price_per_kg": 75.6,
-   "available": false,
+   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -4625,6 +4509,98 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "19grams/no-29-china-espresso",
+   "name": "No. 29 - China Espresso",
+   "roaster": "19grams",
+   "roaster_slug": "19grams",
+   "roaster_country": "DE",
+   "url": "https://19grams.coffee/products/no-29-china-espresso",
+   "origin": "China",
+   "origins": [
+    "China"
+   ],
+   "process": "Anaerob",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 18.9,
+   "price_per_kg": 75.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "19grams/no-29-china-filter",
+   "name": "No. 29 - China Filter",
+   "roaster": "19grams",
+   "roaster_slug": "19grams",
+   "roaster_country": "DE",
+   "url": "https://19grams.coffee/products/no-29-china-filter",
+   "origin": "China",
+   "origins": [
+    "China"
+   ],
+   "process": "Anaerob",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 18.9,
+   "price_per_kg": 75.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "19grams/no-31-china-espresso",
+   "name": "No. 31 - China Espresso",
+   "roaster": "19grams",
+   "roaster_slug": "19grams",
+   "roaster_country": "DE",
+   "url": "https://19grams.coffee/products/no-31-china-espresso",
+   "origin": "China",
+   "origins": [
+    "China"
+   ],
+   "process": "Washed",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 18.9,
+   "price_per_kg": 75.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "19grams/no-34-china-espresso",
+   "name": "No. 34 - China Espresso",
+   "roaster": "19grams",
+   "roaster_slug": "19grams",
+   "roaster_country": "DE",
+   "url": "https://19grams.coffee/products/no-34-china-espresso",
+   "origin": "China",
+   "origins": [
+    "China"
+   ],
+   "process": "Natural",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 18.9,
+   "price_per_kg": 75.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "19grams/nyakabugi-aa-kenia-espresso",
    "name": "Nyakabugi AA - Kenia Espresso",
    "roaster": "19grams",
@@ -4736,29 +4712,6 @@
    "price": 13.9,
    "price_per_kg": 55.6,
    "available": false,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "19grams/roast-for-the-roar-jaguar-kaffee-costa-rica-espresso",
-   "name": "Roast for the Roar - Wilder Costa Rica Espresso",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/roast-for-the-roar-jaguar-kaffee-costa-rica-espresso",
-   "origin": "Costa Rica",
-   "origins": [
-    "Costa Rica"
-   ],
-   "process": "Natural",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 15.9,
-   "price_per_kg": 63.6,
-   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -5756,29 +5709,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "19grams/spring-bloom-filter-blend",
-   "name": "Spring Bloom - Filterröstung",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/spring-bloom-filter-blend",
-   "origin": "Kolumbien",
-   "origins": [
-    "Kolumbien"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 12.9,
-   "price_per_kg": 51.6,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "19grams/telila-entkoffeinierter-athiopien-espresso",
    "name": "Telila - entkoffeinierter Äthiopien Espresso",
    "roaster": "19grams",
@@ -5890,29 +5820,6 @@
    "price": 40.9,
    "price_per_kg": 204.5,
    "available": false,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "19grams/wild-at-heart",
-   "name": "Wild At Heart - perfect Espresso",
-   "roaster": "19grams",
-   "roaster_slug": "19grams",
-   "roaster_country": "DE",
-   "url": "https://19grams.coffee/products/wild-at-heart",
-   "origin": "Brasilien",
-   "origins": [
-    "Brasilien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 12.9,
-   "price_per_kg": 51.6,
-   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -6051,30 +5958,6 @@
    "price": 16.9,
    "price_per_kg": 67.6,
    "available": false,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "bonanza-coffee/ab-kithungururu",
-   "name": "AB Kithungururu",
-   "roaster": "Bonanza Coffee",
-   "roaster_slug": "bonanza-coffee",
-   "roaster_country": "DE",
-   "url": "https://www.bonanzacoffee.de/products/ab-kithungururu",
-   "origin": "Kenia",
-   "origins": [
-    "Kenia"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso",
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 18.9,
-   "price_per_kg": 75.6,
-   "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -6267,9 +6150,34 @@
    "grams": 400,
    "price": 31.9,
    "price_per_kg": 79.75,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "bonanza-coffee/velvet-dusk",
+   "name": "Velvet Dusk",
+   "roaster": "Bonanza Coffee",
+   "roaster_slug": "bonanza-coffee",
+   "roaster_country": "DE",
+   "url": "https://www.bonanzacoffee.de/products/velvet-dusk",
+   "origin": "Blend",
+   "origins": [
+    "Kenia",
+    "Ruanda"
+   ],
+   "process": "Anaerob",
+   "varieties": [],
+   "use": [
+    "Espresso",
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 42.6,
+   "price_per_kg": 170.4,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
   },
   {
    "id": "cabana-roasters/brasilien-serra-negra",
@@ -6455,29 +6363,6 @@
    "grams": 250,
    "price": 17.8,
    "price_per_kg": 71.2,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "cabana-roasters/el-salvador-johny-lemus",
-   "name": "EL SALVADOR | JOHNY LEMUS",
-   "roaster": "Cabana Roasters",
-   "roaster_slug": "cabana-roasters",
-   "roaster_country": "DE",
-   "url": "https://cabanaroasters.de/products/el-salvador-johny-lemus",
-   "origin": "El Salvador",
-   "origins": [
-    "El Salvador"
-   ],
-   "process": "Natural",
-   "varieties": [],
-   "use": [
-    "Omni"
-   ],
-   "grams": 250,
-   "price": 13.6,
-   "price_per_kg": 54.4,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -6968,7 +6853,7 @@
    "origins": [
     "Äthiopien"
    ],
-   "process": "–",
+   "process": "Natural",
    "varieties": [],
    "use": [
     "Espresso",
@@ -7758,29 +7643,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "elbgold/kenia-decaf",
-   "name": "KENIA DECAF",
-   "roaster": "Elbgold",
-   "roaster_slug": "elbgold",
-   "roaster_country": "DE",
-   "url": "https://elbgold.com/products/kenia-decaf",
-   "origin": "Kenia",
-   "origins": [
-    "Kenia"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 250,
-   "price": 9.9,
-   "price_per_kg": 39.6,
-   "available": true,
-   "decaf": true,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "elbgold/kiawamururu",
    "name": "KIAWAMURURU",
    "roaster": "Elbgold",
@@ -8018,6 +7880,29 @@
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "father-carpenter/decaf-colombia-espresso",
+   "name": "Decaf, Tumbaga, Colombia - Espresso",
+   "roaster": "Father Carpenter",
+   "roaster_slug": "father-carpenter",
+   "roaster_country": "DE",
+   "url": "https://fathercarpenter.com/products/decaf-colombia-espresso",
+   "origin": "Kolumbien",
+   "origins": [
+    "Kolumbien"
+   ],
+   "process": "Honey",
+   "varieties": [],
+   "use": [
+    "Espresso"
+   ],
+   "grams": 250,
+   "price": 16.9,
+   "price_per_kg": 67.6,
+   "available": true,
+   "decaf": true,
+   "first_seen": "2026-12-07"
   },
   {
    "id": "father-carpenter/feliciano-huayllas-sl9-peru-espresso",
@@ -8676,52 +8561,6 @@
    "grams": 100,
    "price": 5.97,
    "price_per_kg": 59.7,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "five-elephant/ethiopia-esayas-beriso-espresso",
-   "name": "ETHIOPIA Esayas Beriso – Espresso",
-   "roaster": "Five Elephant",
-   "roaster_slug": "five-elephant",
-   "roaster_country": "DE",
-   "url": "https://fiveelephant.com/products/ethiopia-esayas-beriso-espresso",
-   "origin": "Äthiopien",
-   "origins": [
-    "Äthiopien"
-   ],
-   "process": "Natural",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 100,
-   "price": 6.5,
-   "price_per_kg": 65.0,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "five-elephant/ethiopia-kelloo-lalesa",
-   "name": "ETHIOPIA Kello Lalesa – Filter",
-   "roaster": "Five Elephant",
-   "roaster_slug": "five-elephant",
-   "roaster_country": "DE",
-   "url": "https://fiveelephant.com/products/ethiopia-kelloo-lalesa",
-   "origin": "Äthiopien",
-   "origins": [
-    "Äthiopien"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 19.16,
-   "price_per_kg": 76.64,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -9806,6 +9645,29 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "gota-coffee/thiagito",
+   "name": "THIAGITO",
+   "roaster": "Gota Coffee",
+   "roaster_slug": "gota-coffee",
+   "roaster_country": "AT",
+   "url": "https://gota.coffee/products/thiagito",
+   "origin": "Peru",
+   "origins": [
+    "Peru"
+   ],
+   "process": "Natural",
+   "varieties": [],
+   "use": [
+    "Omni"
+   ],
+   "grams": 250,
+   "price": 16.0,
+   "price_per_kg": 64.0,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "gota-coffee/voldemort",
    "name": "VOLDEMORT",
    "roaster": "Gota Coffee",
@@ -9903,6 +9765,29 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "hoppenworth-ploch/kenyan-filter-coffee-showcase",
+   "name": "Kenyan Filter Coffee Showcase (2x250g)",
+   "roaster": "Hoppenworth & Ploch",
+   "roaster_slug": "hoppenworth-ploch",
+   "roaster_country": "DE",
+   "url": "https://hoppenworth-ploch.de/products/kenyan-filter-coffee-showcase",
+   "origin": "Kenia",
+   "origins": [
+    "Kenia"
+   ],
+   "process": "Natural",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 30.9,
+   "price_per_kg": 123.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "hoppenworth-ploch/winterglow-costa-rica-brasilien",
    "name": "Winterglow - Guatemala / Brasilien",
    "roaster": "Hoppenworth & Ploch",
@@ -9982,9 +9867,9 @@
    "roaster_slug": "kaffeemacher",
    "roaster_country": "DE",
    "url": "https://kaffeemacher.de/products/amigo-filterkaffee",
-   "origin": "Mexiko",
+   "origin": "Guatemala",
    "origins": [
-    "Mexiko"
+    "Guatemala"
    ],
    "process": "Washed",
    "varieties": [],
@@ -9994,7 +9879,7 @@
    "grams": 250,
    "price": 8.9,
    "price_per_kg": 35.6,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -10041,7 +9926,7 @@
    "grams": 250,
    "price": 15.8,
    "price_per_kg": 63.2,
-   "available": true,
+   "available": false,
    "decaf": false,
    "first_seen": "2026-11-29"
   },
@@ -10160,6 +10045,30 @@
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "man-versus-machine/jairo-arcila-cinnamon",
+   "name": "*CHRISTMAS SPECIAL* JAIRO ARCILA CINNAMON, COLOMBIA",
+   "roaster": "Man versus Machine",
+   "roaster_slug": "man-versus-machine",
+   "roaster_country": "DE",
+   "url": "https://mvsm.coffee/products/jairo-arcila-cinnamon",
+   "origin": "Kolumbien",
+   "origins": [
+    "Kolumbien"
+   ],
+   "process": "Anaerob",
+   "varieties": [],
+   "use": [
+    "Espresso",
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 29.9,
+   "price_per_kg": 119.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
   },
   {
    "id": "man-versus-machine/la-aya-el-salvador-sudan-rume",
@@ -10520,29 +10429,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "the-barn/allrounder-coffee",
-   "name": "ALLROUNDER COFFEE",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "roaster_country": "DE",
-   "url": "https://thebarn.de/products/allrounder-coffee",
-   "origin": "Brasilien",
-   "origins": [
-    "Brasilien"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso"
-   ],
-   "grams": 1000,
-   "price": 40.0,
-   "price_per_kg": 40.0,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "the-barn/andres-ramirez",
    "name": "ANDRES RAMIREZ",
    "roaster": "The Barn",
@@ -10653,32 +10539,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 25.0,
-   "price_per_kg": 100.0,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "the-barn/autumn-coffee",
-   "name": "AUTUMN COFFEE",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "roaster_country": "DE",
-   "url": "https://thebarn.de/products/autumn-coffee",
-   "origin": "El Salvador",
-   "origins": [
-    "El Salvador"
-   ],
-   "process": "–",
-   "varieties": [],
-   "use": [
-    "Espresso",
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 12.72,
-   "price_per_kg": 50.88,
+   "price": 27.8,
+   "price_per_kg": 111.2,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -10723,8 +10585,8 @@
     "Filter"
    ],
    "grams": 200,
-   "price": 15.22,
-   "price_per_kg": 76.1,
+   "price": 17.9,
+   "price_per_kg": 89.5,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -10747,8 +10609,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 13.8,
-   "price_per_kg": 55.2,
+   "price": 18.4,
+   "price_per_kg": 73.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -10802,30 +10664,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "the-barn/caballero-black-edition",
-   "name": "CABALLERO BLACK EDITION",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "roaster_country": "DE",
-   "url": "https://thebarn.de/products/caballero-black-edition",
-   "origin": "Honduras",
-   "origins": [
-    "Honduras"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Espresso",
-    "Filter"
-   ],
-   "grams": 200,
-   "price": 13.13,
-   "price_per_kg": 65.65,
-   "available": true,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "the-barn/chelbesa-natural",
    "name": "CHELBESA",
    "roaster": "The Barn",
@@ -10866,8 +10704,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 12.68,
-   "price_per_kg": 50.72,
+   "price": 16.9,
+   "price_per_kg": 67.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11128,8 +10966,8 @@
     "Filter"
    ],
    "grams": 200,
-   "price": 13.09,
-   "price_per_kg": 65.45,
+   "price": 15.4,
+   "price_per_kg": 77.0,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11151,8 +10989,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 18.62,
-   "price_per_kg": 74.48,
+   "price": 21.9,
+   "price_per_kg": 87.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11222,8 +11060,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 16.07,
-   "price_per_kg": 64.28,
+   "price": 18.9,
+   "price_per_kg": 75.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11245,8 +11083,32 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 17.35,
-   "price_per_kg": 69.4,
+   "price": 20.4,
+   "price_per_kg": 81.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "the-barn/autumn-coffee",
+   "name": "HIMALAYA PINEAPPLE",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "roaster_country": "DE",
+   "url": "https://thebarn.de/products/autumn-coffee",
+   "origin": "El Salvador",
+   "origins": [
+    "El Salvador"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Espresso",
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 15.9,
+   "price_per_kg": 63.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11268,8 +11130,8 @@
     "Espresso"
    ],
    "grams": 250,
-   "price": 15.22,
-   "price_per_kg": 60.88,
+   "price": 17.9,
+   "price_per_kg": 71.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11459,8 +11321,8 @@
     "Filter"
    ],
    "grams": 200,
-   "price": 13.94,
-   "price_per_kg": 69.7,
+   "price": 16.4,
+   "price_per_kg": 82.0,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11483,8 +11345,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 14.37,
-   "price_per_kg": 57.48,
+   "price": 16.9,
+   "price_per_kg": 67.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11678,30 +11540,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "id": "the-barn/la-colina",
-   "name": "LA COLINA WASHED",
-   "roaster": "The Barn",
-   "roaster_slug": "the-barn",
-   "roaster_country": "DE",
-   "url": "https://thebarn.de/products/la-colina",
-   "origin": "Guatemala",
-   "origins": [
-    "Guatemala"
-   ],
-   "process": "Washed",
-   "varieties": [],
-   "use": [
-    "Espresso",
-    "Filter"
-   ],
-   "grams": 250,
-   "price": 12.32,
-   "price_per_kg": 49.28,
-   "available": false,
-   "decaf": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "the-barn/finca-la-negrita",
    "name": "LA NEGRITA RED GESHA",
    "roaster": "The Barn",
@@ -11768,8 +11606,8 @@
     "Espresso"
    ],
    "grams": 250,
-   "price": 13.94,
-   "price_per_kg": 55.76,
+   "price": 16.4,
+   "price_per_kg": 65.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11791,8 +11629,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 16.07,
-   "price_per_kg": 64.28,
+   "price": 18.9,
+   "price_per_kg": 75.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11816,8 +11654,8 @@
     "Espresso"
    ],
    "grams": 250,
-   "price": 13.94,
-   "price_per_kg": 55.76,
+   "price": 16.4,
+   "price_per_kg": 65.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -11981,8 +11819,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 16.07,
-   "price_per_kg": 64.28,
+   "price": 18.9,
+   "price_per_kg": 75.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -12004,8 +11842,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 17.75,
-   "price_per_kg": 71.0,
+   "price": 20.9,
+   "price_per_kg": 83.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -12057,6 +11895,29 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "the-barn/sundrop",
+   "name": "SUNDROP",
+   "roaster": "The Barn",
+   "roaster_slug": "the-barn",
+   "roaster_country": "DE",
+   "url": "https://thebarn.de/products/sundrop",
+   "origin": "Brasilien",
+   "origins": [
+    "Brasilien"
+   ],
+   "process": "–",
+   "varieties": [],
+   "use": [
+    "Filter"
+   ],
+   "grams": 250,
+   "price": 16.4,
+   "price_per_kg": 65.6,
+   "available": true,
+   "decaf": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "the-barn/sundrop-peaberry",
    "name": "SUNDROP PEABERRY",
    "roaster": "The Barn",
@@ -12073,8 +11934,8 @@
     "Espresso"
    ],
    "grams": 250,
-   "price": 13.52,
-   "price_per_kg": 54.08,
+   "price": 15.9,
+   "price_per_kg": 63.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
@@ -12099,8 +11960,8 @@
     "Filter"
    ],
    "grams": 250,
-   "price": 14.79,
-   "price_per_kg": 59.16,
+   "price": 17.4,
+   "price_per_kg": 69.6,
    "available": true,
    "decaf": false,
    "first_seen": "2026-11-29"
